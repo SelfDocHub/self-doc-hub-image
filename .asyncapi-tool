@@ -1,0 +1,15 @@
+{
+  "title": "SelfDocHub",
+  "description": "Self-hosted portal for API documentation. Collects AsyncAPI (2.0-2.6 and 3.x), OpenAPI, OpenRPC and GraphQL specifications from many services in one place, keeps version history with an automatic change log, and provides search, navigation by operations, markdown overlays, PDF export, roles, SSO and an MCP server. Single binary or Docker image, SQLite storage.",
+  "links": {
+    "websiteUrl": "https://selfdochub.com",
+    "docsUrl": "https://selfdochub.com/documentation",
+    "repoUrl": "https://github.com/SelfDocHub/self-doc-hub-image"
+  },
+  "filters": {
+    "language": "Go",
+    "technology": ["Docker"],
+    "categories": ["documentation-generator", "directories"],
+    "hasCommercial": true
+  }
+}
