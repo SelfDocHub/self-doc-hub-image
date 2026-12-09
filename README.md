@@ -58,6 +58,21 @@ All state lives in the `docs-hub-data` Docker volume (mounted at `/data`). Run e
 
 Other settings are optional; see the [configuration reference](https://selfdochub.com/documentation/configuration).
 
+## Publish specifications from CI
+
+On GitHub, the [Publish API spec to SelfDocHub](https://github.com/SelfDocHub/publish-action) action publishes an OpenAPI, AsyncAPI, OpenRPC or GraphQL document to your instance from a workflow:
+
+```yaml
+- uses: SelfDocHub/publish-action@v1
+  with:
+    url: https://docs.example.com
+    service: billing-api
+    file: openapi.yaml
+    token: ${{ secrets.DOCS_UPLOAD_TOKEN }}
+```
+
+See [Publishing a Specification](https://selfdochub.com/documentation/publishing-specifications) for the request, tokens and branches.
+
 ## Documentation
 
 Full documentation: <https://selfdochub.com>
