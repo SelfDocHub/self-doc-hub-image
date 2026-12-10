@@ -1450,3 +1450,125 @@ endpoint.history_empty_text: empty
 endpoint.history_no_longer_deprecated: No longer deprecated
 endpoint.history_now_deprecated: Deprecated
 endpoint.history_truncated: The text is shown cut at 32 KB.
+role.admin: Admin
+role.editor: Editor
+role.reader: Reader
+role.super_admin: Super admin
+arazzo.broken_steps: steps without an operation
+arazzo.calls_workflow: Runs the scenario
+arazzo.depends_on: Depends on
+arazzo.editor_add: Add a scenario
+arazzo.editor_add_source: Add source
+arazzo.editor_add_step: Add step
+arazzo.editor_call: Calls
+arazzo.editor_call_operation: an operation
+arazzo.editor_call_workflow: another scenario
+arazzo.editor_choose_operation: Operation...
+arazzo.editor_choose_source: Source...
+arazzo.editor_choose_workflow: Scenario...
+arazzo.editor_create: Create scenarios from scratch
+arazzo.editor_criteria: Success criteria (one condition per line)
+arazzo.editor_description: Description
+arazzo.editor_discard: Discard the changes of the scenarios?
+arazzo.editor_doc_title: Title
+arazzo.editor_doc_version: Version
+arazzo.editor_document: Document
+arazzo.editor_edit: Edit the scenario
+arazzo.editor_graph_note: Links of the graph change the order and the actions of the steps.
+arazzo.editor_hint_pick_source: Click the step the link starts from, then the step it leads to.
+arazzo.editor_hint_pick_target: Now click the step or scenario the link leads to.
+arazzo.editor_json: Step as JSON (parameters, request body, actions, anything else)
+arazzo.editor_json_invalid: The JSON of the step is not valid
+arazzo.editor_link: Link
+arazzo.editor_move_down: Move down
+arazzo.editor_move_up: Move up
+arazzo.editor_no_access: "You cannot edit this scenario: it calls services you have no access to."
+arazzo.editor_outputs: Outputs (name = expression, one per line)
+arazzo.editor_problems: Problems of the document
+arazzo.editor_remove: Remove
+arazzo.editor_save: Save as a new version
+arazzo.editor_saved: Saved.
+arazzo.editor_source_name: Name
+arazzo.editor_source_url: Address of the description
+arazzo.editor_sources: Sources
+arazzo.editor_step_description: What the step does
+arazzo.editor_step_id: Step id
+arazzo.editor_steps: Steps
+arazzo.editor_summary: Summary
+arazzo.editor_title: Edit scenarios
+arazzo.editor_unbound: No service is bound to the source
+arazzo.editor_unlink: Remove link
+arazzo.editor_workflow: Scenario
+arazzo.editor_workflow_id: Scenario id
+arazzo.event_broken: Steps stopped matching the documentation of the service
+arazzo.event_restored: The scenarios are consistent with the documentation again.
+arazzo.events: Scenario history
+arazzo.graph: Graph
+arazzo.hidden_steps: steps without access
+arazzo.import_inspect_failed: The document cannot be read
+arazzo.import_sources_hint: Choose the OpenAPI service for every source description of the document. All of them must be bound.
+arazzo.import_sources_incomplete: Bind every source description to a service first.
+arazzo.import_sources_title: Services the scenarios call
+arazzo.inputs: Inputs
+arazzo.link_failure: on failure go to
+arazzo.link_next: next step
+arazzo.link_retry: retry on failure
+arazzo.link_success: on success go to
+arazzo.load_failed: The scenarios cannot be loaded
+arazzo.mermaid_copied: The Mermaid diagram is copied.
+arazzo.mermaid_copy: Copy as Mermaid
+arazzo.mermaid_download: Download Mermaid file
+arazzo.no_events: Nothing has changed in the services the scenarios call.
+arazzo.no_workflows: The document has no scenarios.
+arazzo.on_failure: On failure
+arazzo.on_success: On success
+arazzo.outputs: Outputs
+arazzo.parameters: Parameters
+arazzo.request_body: Request body
+arazzo.scenarios: Scenarios
+arazzo.source_change: Bind to
+arazzo.source_choose: Choose a service...
+arazzo.source_hidden: Bound (you have no access to the service)
+arazzo.source_name: Source
+arazzo.source_no_access: No access
+arazzo.source_service: Service
+arazzo.source_service_missing: Service not available
+arazzo.source_unbound: Not bound
+arazzo.sources: Source descriptions
+arazzo.state_no_access: No access
+arazzo.state_no_branch: No such branch
+arazzo.state_ok: Found
+arazzo.state_operation_missing: Operation not found
+arazzo.state_service_missing: Service not available
+arazzo.step_no_access: This step calls a service you have no access to.
+arazzo.step_word: step
+arazzo.steps: Steps
+arazzo.steps_word: steps
+arazzo.success_criteria: Success criteria
+arazzo.used_in_scenarios: Used in scenarios
+arazzo.warning_no_branch_after: has no branch
+arazzo.warning_no_branch_before: The service
+arazzo.warning_operation_missing: These steps call operations that the current documentation of the service no longer has, service
+arazzo.warning_service_missing: No service is bound to the source
+admin.spec_format: Documentation type
+admin.spec_format_choose: Choose a type
+admin.spec_format_hint: The service accepts only documents of this type; it cannot be changed later.
+admin.spec_format_locked: Fixed by the first version
+nav.service_format_arazzo: Arazzo
+arazzo.scenario: Scenario
+arazzo.status: Status
+arazzo.summary: Summary
+arazzo.graph_fullscreen: Full screen
+arazzo.graph_fullscreen_exit: Exit full screen
+arazzo.copy_step_link: Copy link to this step
+admin.created: Service created
+admin.token_warning: The token will not be shown again. Copy it now; if it is lost, it can only be replaced with a new one (Rotate token).
+breadcrumbs.home: Home
+labels.filter_remove: Remove the label from the filter
+mcp.token_tools: Tools
+notifications.filter_from: From
+notifications.filter_to: To
+notifications.history_total: "Total: {count}"
+notifications.no_deliveries_match: No deliveries match the filters.
+notifications.page_size: Rows per page
+notifications.period_invalid: The start date is later than the end date.

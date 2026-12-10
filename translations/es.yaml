@@ -1450,3 +1450,125 @@ endpoint.history_empty_text: vacío
 endpoint.history_no_longer_deprecated: Ya no está obsoleto
 endpoint.history_now_deprecated: Obsoleto
 endpoint.history_truncated: El texto se muestra cortado a 32 KB.
+role.admin: Administrador
+role.editor: Editor
+role.reader: Lector
+role.super_admin: Superadministrador
+arazzo.broken_steps: pasos sin operación
+arazzo.calls_workflow: Ejecuta el escenario
+arazzo.depends_on: Depende de
+arazzo.editor_add: Añadir un escenario
+arazzo.editor_add_source: Añadir fuente
+arazzo.editor_add_step: Añadir paso
+arazzo.editor_call: Llama a
+arazzo.editor_call_operation: una operación
+arazzo.editor_call_workflow: otro escenario
+arazzo.editor_choose_operation: Operación...
+arazzo.editor_choose_source: Fuente...
+arazzo.editor_choose_workflow: Escenario...
+arazzo.editor_create: Crear escenarios desde cero
+arazzo.editor_criteria: Criterios de éxito (una condición por línea)
+arazzo.editor_description: Descripción
+arazzo.editor_discard: ¿Descartar los cambios de los escenarios?
+arazzo.editor_doc_title: Título
+arazzo.editor_doc_version: Versión
+arazzo.editor_document: Documento
+arazzo.editor_edit: Editar el escenario
+arazzo.editor_graph_note: Los enlaces del grafo cambian el orden y las acciones de los pasos.
+arazzo.editor_hint_pick_source: Haga clic en el paso del que parte el enlace y después en el paso al que lleva.
+arazzo.editor_hint_pick_target: Ahora haga clic en el paso o escenario al que lleva el enlace.
+arazzo.editor_json: Paso como JSON (parámetros, cuerpo de la solicitud, acciones, cualquier otra cosa)
+arazzo.editor_json_invalid: El JSON del paso no es válido
+arazzo.editor_link: Enlace
+arazzo.editor_move_down: Mover abajo
+arazzo.editor_move_up: Mover arriba
+arazzo.editor_no_access: "No puede editar este escenario: llama a servicios a los que no tiene acceso."
+arazzo.editor_outputs: Salidas (nombre = expresión, una por línea)
+arazzo.editor_problems: Problemas del documento
+arazzo.editor_remove: Quitar
+arazzo.editor_save: Guardar como nueva versión
+arazzo.editor_saved: Guardado.
+arazzo.editor_source_name: Nombre
+arazzo.editor_source_url: Dirección de la descripción
+arazzo.editor_sources: Fuentes
+arazzo.editor_step_description: Qué hace el paso
+arazzo.editor_step_id: ID del paso
+arazzo.editor_steps: Pasos
+arazzo.editor_summary: Resumen
+arazzo.editor_title: Editar escenarios
+arazzo.editor_unbound: No hay ningún servicio vinculado a la fuente
+arazzo.editor_unlink: Quitar enlace
+arazzo.editor_workflow: Escenario
+arazzo.editor_workflow_id: ID del escenario
+arazzo.event_broken: Los pasos dejaron de coincidir con la documentación del servicio
+arazzo.event_restored: Los escenarios vuelven a ser coherentes con la documentación.
+arazzo.events: Historial de escenarios
+arazzo.graph: Grafo
+arazzo.hidden_steps: pasos sin acceso
+arazzo.import_inspect_failed: No se puede leer el documento
+arazzo.import_sources_hint: Elija el servicio OpenAPI para cada descripción de origen del documento. Todas deben estar vinculadas.
+arazzo.import_sources_incomplete: Primero vincule cada descripción de origen a un servicio.
+arazzo.import_sources_title: Servicios a los que llaman los escenarios
+arazzo.inputs: Entradas
+arazzo.link_failure: en caso de fallo ir a
+arazzo.link_next: paso siguiente
+arazzo.link_retry: reintentar en caso de fallo
+arazzo.link_success: en caso de éxito ir a
+arazzo.load_failed: No se pueden cargar los escenarios
+arazzo.mermaid_copied: El diagrama Mermaid se ha copiado.
+arazzo.mermaid_copy: Copiar como Mermaid
+arazzo.mermaid_download: Descargar archivo Mermaid
+arazzo.no_events: No ha cambiado nada en los servicios a los que llaman los escenarios.
+arazzo.no_workflows: El documento no tiene escenarios.
+arazzo.on_failure: En caso de fallo
+arazzo.on_success: En caso de éxito
+arazzo.outputs: Salidas
+arazzo.parameters: Parámetros
+arazzo.request_body: Cuerpo de la solicitud
+arazzo.scenarios: Escenarios
+arazzo.source_change: Vincular a
+arazzo.source_choose: Elija un servicio...
+arazzo.source_hidden: Vinculado (no tiene acceso al servicio)
+arazzo.source_name: Fuente
+arazzo.source_no_access: Sin acceso
+arazzo.source_service: Servicio
+arazzo.source_service_missing: Servicio no disponible
+arazzo.source_unbound: Sin vincular
+arazzo.sources: Descripciones de origen
+arazzo.state_no_access: Sin acceso
+arazzo.state_no_branch: La rama no existe
+arazzo.state_ok: Encontrado
+arazzo.state_operation_missing: Operación no encontrada
+arazzo.state_service_missing: Servicio no disponible
+arazzo.step_no_access: Este paso llama a un servicio al que no tiene acceso.
+arazzo.step_word: paso
+arazzo.steps: Pasos
+arazzo.steps_word: pasos
+arazzo.success_criteria: Criterios de éxito
+arazzo.used_in_scenarios: Usado en escenarios
+arazzo.warning_no_branch_after: no tiene la rama
+arazzo.warning_no_branch_before: El servicio
+arazzo.warning_operation_missing: Estos pasos llaman a operaciones que ya no existen en la documentación actual del servicio, servicio
+arazzo.warning_service_missing: No hay ningún servicio vinculado a la fuente
+admin.spec_format: Tipo de documentación
+admin.spec_format_choose: Elija un tipo
+admin.spec_format_hint: El servicio solo acepta documentos de este tipo; no se puede cambiar más adelante.
+admin.spec_format_locked: Fijado por la primera versión
+nav.service_format_arazzo: Arazzo
+arazzo.scenario: Escenario
+arazzo.status: Estado
+arazzo.summary: Resumen
+arazzo.graph_fullscreen: Pantalla completa
+arazzo.graph_fullscreen_exit: Salir de pantalla completa
+arazzo.copy_step_link: Copiar enlace a este paso
+admin.created: Servicio creado
+admin.token_warning: El token no se volverá a mostrar. Cópielo ahora; si se pierde, solo se puede sustituir por uno nuevo (Rotar token).
+breadcrumbs.home: Inicio
+labels.filter_remove: Quitar la marca del filtro
+mcp.token_tools: Herramientas
+notifications.filter_from: Desde
+notifications.filter_to: Hasta
+notifications.history_total: "Total: {count}"
+notifications.no_deliveries_match: Ningún envío coincide con los filtros.
+notifications.page_size: Filas por página
+notifications.period_invalid: La fecha de inicio es posterior a la fecha de fin.

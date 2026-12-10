@@ -1450,3 +1450,125 @@ endpoint.history_empty_text: vazio
 endpoint.history_no_longer_deprecated: Não é mais obsoleto
 endpoint.history_now_deprecated: Obsoleto
 endpoint.history_truncated: O texto é exibido cortado em 32 KB.
+role.admin: Admin
+role.editor: Editor
+role.reader: Leitor
+role.super_admin: Superadmin
+arazzo.broken_steps: passos sem operação
+arazzo.calls_workflow: Executa o cenário
+arazzo.depends_on: Depende de
+arazzo.editor_add: Adicionar um cenário
+arazzo.editor_add_source: Adicionar fonte
+arazzo.editor_add_step: Adicionar passo
+arazzo.editor_call: Chama
+arazzo.editor_call_operation: uma operação
+arazzo.editor_call_workflow: outro cenário
+arazzo.editor_choose_operation: Operação...
+arazzo.editor_choose_source: Fonte...
+arazzo.editor_choose_workflow: Cenário...
+arazzo.editor_create: Criar cenários do zero
+arazzo.editor_criteria: Critérios de sucesso (uma condição por linha)
+arazzo.editor_description: Descrição
+arazzo.editor_discard: Descartar as alterações dos cenários?
+arazzo.editor_doc_title: Título
+arazzo.editor_doc_version: Versão
+arazzo.editor_document: Documento
+arazzo.editor_edit: Editar o cenário
+arazzo.editor_graph_note: Os vínculos do grafo alteram a ordem e as ações dos passos.
+arazzo.editor_hint_pick_source: Clique no passo de onde o vínculo parte e depois no passo para onde ele leva.
+arazzo.editor_hint_pick_target: Agora clique no passo ou cenário para onde o vínculo leva.
+arazzo.editor_json: Passo em JSON (parâmetros, corpo da requisição, ações, qualquer outra coisa)
+arazzo.editor_json_invalid: O JSON do passo não é válido
+arazzo.editor_link: Vínculo
+arazzo.editor_move_down: Mover para baixo
+arazzo.editor_move_up: Mover para cima
+arazzo.editor_no_access: "Você não pode editar este cenário: ele chama serviços aos quais você não tem acesso."
+arazzo.editor_outputs: Saídas (nome = expressão, uma por linha)
+arazzo.editor_problems: Problemas do documento
+arazzo.editor_remove: Remover
+arazzo.editor_save: Salvar como nova versão
+arazzo.editor_saved: Salvo.
+arazzo.editor_source_name: Nome
+arazzo.editor_source_url: Endereço da descrição
+arazzo.editor_sources: Fontes
+arazzo.editor_step_description: O que o passo faz
+arazzo.editor_step_id: ID do passo
+arazzo.editor_steps: Passos
+arazzo.editor_summary: Resumo
+arazzo.editor_title: Editar cenários
+arazzo.editor_unbound: Nenhum serviço está vinculado à fonte
+arazzo.editor_unlink: Remover vínculo
+arazzo.editor_workflow: Cenário
+arazzo.editor_workflow_id: ID do cenário
+arazzo.event_broken: Os passos deixaram de corresponder à documentação do serviço
+arazzo.event_restored: Os cenários voltaram a ser consistentes com a documentação.
+arazzo.events: Histórico dos cenários
+arazzo.graph: Grafo
+arazzo.hidden_steps: passos sem acesso
+arazzo.import_inspect_failed: Não é possível ler o documento
+arazzo.import_sources_hint: Escolha o serviço OpenAPI para cada descrição de origem do documento. Todas precisam estar vinculadas.
+arazzo.import_sources_incomplete: Primeiro vincule cada descrição de origem a um serviço.
+arazzo.import_sources_title: Serviços que os cenários chamam
+arazzo.inputs: Entradas
+arazzo.link_failure: em caso de falha ir para
+arazzo.link_next: próximo passo
+arazzo.link_retry: tentar novamente em caso de falha
+arazzo.link_success: em caso de sucesso ir para
+arazzo.load_failed: Não é possível carregar os cenários
+arazzo.mermaid_copied: O diagrama Mermaid foi copiado.
+arazzo.mermaid_copy: Copiar como Mermaid
+arazzo.mermaid_download: Baixar arquivo Mermaid
+arazzo.no_events: Nada mudou nos serviços que os cenários chamam.
+arazzo.no_workflows: O documento não tem cenários.
+arazzo.on_failure: Em caso de falha
+arazzo.on_success: Em caso de sucesso
+arazzo.outputs: Saídas
+arazzo.parameters: Parâmetros
+arazzo.request_body: Corpo da requisição
+arazzo.scenarios: Cenários
+arazzo.source_change: Vincular a
+arazzo.source_choose: Escolha um serviço...
+arazzo.source_hidden: Vinculado (você não tem acesso ao serviço)
+arazzo.source_name: Fonte
+arazzo.source_no_access: Sem acesso
+arazzo.source_service: Serviço
+arazzo.source_service_missing: Serviço indisponível
+arazzo.source_unbound: Não vinculado
+arazzo.sources: Descrições de origem
+arazzo.state_no_access: Sem acesso
+arazzo.state_no_branch: Branch inexistente
+arazzo.state_ok: Encontrado
+arazzo.state_operation_missing: Operação não encontrada
+arazzo.state_service_missing: Serviço indisponível
+arazzo.step_no_access: Este passo chama um serviço ao qual você não tem acesso.
+arazzo.step_word: passo
+arazzo.steps: Passos
+arazzo.steps_word: passos
+arazzo.success_criteria: Critérios de sucesso
+arazzo.used_in_scenarios: Usado em cenários
+arazzo.warning_no_branch_after: não tem o branch
+arazzo.warning_no_branch_before: O serviço
+arazzo.warning_operation_missing: Estes passos chamam operações que não existem mais na documentação atual do serviço, serviço
+arazzo.warning_service_missing: Nenhum serviço está vinculado à fonte
+admin.spec_format: Tipo de documentação
+admin.spec_format_choose: Escolha um tipo
+admin.spec_format_hint: O serviço aceita apenas documentos deste tipo; ele não pode ser alterado depois.
+admin.spec_format_locked: Definido pela primeira versão
+nav.service_format_arazzo: Arazzo
+arazzo.scenario: Cenário
+arazzo.status: Status
+arazzo.summary: Resumo
+arazzo.graph_fullscreen: Tela cheia
+arazzo.graph_fullscreen_exit: Sair da tela cheia
+arazzo.copy_step_link: Copiar link para este passo
+admin.created: Serviço criado
+admin.token_warning: O token não será mostrado novamente. Copie-o agora; se for perdido, só poderá ser substituído por um novo (Rotacionar token).
+breadcrumbs.home: Início
+labels.filter_remove: Remover o rótulo do filtro
+mcp.token_tools: Ferramentas
+notifications.filter_from: De
+notifications.filter_to: Até
+notifications.history_total: "Total: {count}"
+notifications.no_deliveries_match: Nenhum envio corresponde aos filtros.
+notifications.page_size: Linhas por página
+notifications.period_invalid: A data inicial é posterior à data final.

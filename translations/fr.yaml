@@ -1450,3 +1450,125 @@ endpoint.history_empty_text: vide
 endpoint.history_no_longer_deprecated: N'est plus obsolète
 endpoint.history_now_deprecated: Obsolète
 endpoint.history_truncated: Le texte est affiché tronqué à 32 Ko.
+role.admin: Admin
+role.editor: Éditeur
+role.reader: Lecteur
+role.super_admin: Super-admin
+arazzo.broken_steps: étapes sans opération
+arazzo.calls_workflow: Exécute le scénario
+arazzo.depends_on: Dépend de
+arazzo.editor_add: Ajouter un scénario
+arazzo.editor_add_source: Ajouter une source
+arazzo.editor_add_step: Ajouter une étape
+arazzo.editor_call: Appelle
+arazzo.editor_call_operation: une opération
+arazzo.editor_call_workflow: un autre scénario
+arazzo.editor_choose_operation: Opération...
+arazzo.editor_choose_source: Source...
+arazzo.editor_choose_workflow: Scénario...
+arazzo.editor_create: Créer des scénarios à partir de zéro
+arazzo.editor_criteria: Critères de succès (une condition par ligne)
+arazzo.editor_description: Description
+arazzo.editor_discard: Annuler les modifications des scénarios ?
+arazzo.editor_doc_title: Titre
+arazzo.editor_doc_version: Version
+arazzo.editor_document: Document
+arazzo.editor_edit: Modifier le scénario
+arazzo.editor_graph_note: Les liens du graphe modifient l'ordre et les actions des étapes.
+arazzo.editor_hint_pick_source: Cliquez sur l'étape d'où part le lien, puis sur l'étape vers laquelle il mène.
+arazzo.editor_hint_pick_target: Cliquez maintenant sur l'étape ou le scénario vers lequel mène le lien.
+arazzo.editor_json: Étape en JSON (paramètres, corps de la requête, actions, tout le reste)
+arazzo.editor_json_invalid: Le JSON de l'étape n'est pas valide
+arazzo.editor_link: Lien
+arazzo.editor_move_down: Descendre
+arazzo.editor_move_up: Monter
+arazzo.editor_no_access: "Vous ne pouvez pas modifier ce scénario : il appelle des services auxquels vous n'avez pas accès."
+arazzo.editor_outputs: Sorties (nom = expression, une par ligne)
+arazzo.editor_problems: Problèmes du document
+arazzo.editor_remove: Supprimer
+arazzo.editor_save: Enregistrer comme nouvelle version
+arazzo.editor_saved: Enregistré.
+arazzo.editor_source_name: Nom
+arazzo.editor_source_url: Adresse de la description
+arazzo.editor_sources: Sources
+arazzo.editor_step_description: Ce que fait l'étape
+arazzo.editor_step_id: ID de l'étape
+arazzo.editor_steps: Étapes
+arazzo.editor_summary: Résumé
+arazzo.editor_title: Modifier les scénarios
+arazzo.editor_unbound: Aucun service n'est lié à la source
+arazzo.editor_unlink: Supprimer le lien
+arazzo.editor_workflow: Scénario
+arazzo.editor_workflow_id: ID du scénario
+arazzo.event_broken: Des étapes ne correspondent plus à la documentation du service
+arazzo.event_restored: Les scénarios sont de nouveau cohérents avec la documentation.
+arazzo.events: Historique des scénarios
+arazzo.graph: Graphe
+arazzo.hidden_steps: étapes sans accès
+arazzo.import_inspect_failed: Le document ne peut pas être lu
+arazzo.import_sources_hint: Choisissez le service OpenAPI pour chaque description source du document. Toutes doivent être liées.
+arazzo.import_sources_incomplete: Liez d'abord chaque description source à un service.
+arazzo.import_sources_title: Services appelés par les scénarios
+arazzo.inputs: Entrées
+arazzo.link_failure: en cas d'échec aller à
+arazzo.link_next: étape suivante
+arazzo.link_retry: réessayer en cas d'échec
+arazzo.link_success: en cas de succès aller à
+arazzo.load_failed: Les scénarios ne peuvent pas être chargés
+arazzo.mermaid_copied: Le diagramme Mermaid est copié.
+arazzo.mermaid_copy: Copier au format Mermaid
+arazzo.mermaid_download: Télécharger le fichier Mermaid
+arazzo.no_events: Rien n'a changé dans les services appelés par les scénarios.
+arazzo.no_workflows: Le document ne contient aucun scénario.
+arazzo.on_failure: En cas d'échec
+arazzo.on_success: En cas de succès
+arazzo.outputs: Sorties
+arazzo.parameters: Paramètres
+arazzo.request_body: Corps de la requête
+arazzo.scenarios: Scénarios
+arazzo.source_change: Lier à
+arazzo.source_choose: Choisir un service...
+arazzo.source_hidden: Lié (vous n'avez pas accès au service)
+arazzo.source_name: Source
+arazzo.source_no_access: Pas d'accès
+arazzo.source_service: Service
+arazzo.source_service_missing: Service indisponible
+arazzo.source_unbound: Non lié
+arazzo.sources: Descriptions sources
+arazzo.state_no_access: Pas d'accès
+arazzo.state_no_branch: Branche inexistante
+arazzo.state_ok: Trouvé
+arazzo.state_operation_missing: Opération introuvable
+arazzo.state_service_missing: Service indisponible
+arazzo.step_no_access: Cette étape appelle un service auquel vous n'avez pas accès.
+arazzo.step_word: étape
+arazzo.steps: Étapes
+arazzo.steps_word: étapes
+arazzo.success_criteria: Critères de succès
+arazzo.used_in_scenarios: Utilisé dans les scénarios
+arazzo.warning_no_branch_after: n'a pas de branche
+arazzo.warning_no_branch_before: Le service
+arazzo.warning_operation_missing: Ces étapes appellent des opérations qui n'existent plus dans la documentation actuelle du service, service
+arazzo.warning_service_missing: Aucun service n'est lié à la source
+admin.spec_format: Type de documentation
+admin.spec_format_choose: Choisir un type
+admin.spec_format_hint: Le service n'accepte que les documents de ce type ; il ne pourra pas être modifié par la suite.
+admin.spec_format_locked: Fixé par la première version
+nav.service_format_arazzo: Arazzo
+arazzo.scenario: Scénario
+arazzo.status: Statut
+arazzo.summary: Résumé
+arazzo.graph_fullscreen: Plein écran
+arazzo.graph_fullscreen_exit: Quitter le plein écran
+arazzo.copy_step_link: Copier le lien vers cette étape
+admin.created: Service créé
+admin.token_warning: Le jeton ne sera plus affiché. Copiez-le maintenant ; s'il est perdu, il ne pourra être remplacé que par un nouveau (Régénérer le jeton).
+breadcrumbs.home: Accueil
+labels.filter_remove: Retirer l'étiquette du filtre
+mcp.token_tools: Outils
+notifications.filter_from: Du
+notifications.filter_to: Au
+notifications.history_total: "Total : {count}"
+notifications.no_deliveries_match: Aucun envoi ne correspond aux filtres.
+notifications.page_size: Lignes par page
+notifications.period_invalid: La date de début est postérieure à la date de fin.

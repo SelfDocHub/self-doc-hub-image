@@ -1450,3 +1450,125 @@ endpoint.history_empty_text: leer
 endpoint.history_no_longer_deprecated: Nicht mehr veraltet
 endpoint.history_now_deprecated: Veraltet
 endpoint.history_truncated: Der Text wird bei 32 KB gekürzt angezeigt.
+role.admin: Admin
+role.editor: Editor
+role.reader: Leser
+role.super_admin: Superadmin
+arazzo.broken_steps: Schritte ohne Operation
+arazzo.calls_workflow: Führt das Szenario aus
+arazzo.depends_on: Hängt ab von
+arazzo.editor_add: Szenario hinzufügen
+arazzo.editor_add_source: Quelle hinzufügen
+arazzo.editor_add_step: Schritt hinzufügen
+arazzo.editor_call: Ruft auf
+arazzo.editor_call_operation: eine Operation
+arazzo.editor_call_workflow: ein anderes Szenario
+arazzo.editor_choose_operation: Operation...
+arazzo.editor_choose_source: Quelle...
+arazzo.editor_choose_workflow: Szenario...
+arazzo.editor_create: Szenarien von Grund auf erstellen
+arazzo.editor_criteria: Erfolgskriterien (eine Bedingung pro Zeile)
+arazzo.editor_description: Beschreibung
+arazzo.editor_discard: Änderungen an den Szenarien verwerfen?
+arazzo.editor_doc_title: Titel
+arazzo.editor_doc_version: Version
+arazzo.editor_document: Dokument
+arazzo.editor_edit: Szenario bearbeiten
+arazzo.editor_graph_note: Verbindungen im Graphen ändern die Reihenfolge und die Aktionen der Schritte.
+arazzo.editor_hint_pick_source: Klicken Sie auf den Schritt, von dem die Verbindung ausgeht, dann auf den Schritt, zu dem sie führt.
+arazzo.editor_hint_pick_target: Klicken Sie nun auf den Schritt oder das Szenario, zu dem die Verbindung führt.
+arazzo.editor_json: Schritt als JSON (Parameter, Request-Body, Aktionen, alles Weitere)
+arazzo.editor_json_invalid: Das JSON des Schritts ist ungültig
+arazzo.editor_link: Verbindung
+arazzo.editor_move_down: Nach unten
+arazzo.editor_move_up: Nach oben
+arazzo.editor_no_access: "Sie können dieses Szenario nicht bearbeiten: Es ruft Services auf, auf die Sie keinen Zugriff haben."
+arazzo.editor_outputs: Ausgaben (Name = Ausdruck, einer pro Zeile)
+arazzo.editor_problems: Probleme des Dokuments
+arazzo.editor_remove: Entfernen
+arazzo.editor_save: Als neue Version speichern
+arazzo.editor_saved: Gespeichert.
+arazzo.editor_source_name: Name
+arazzo.editor_source_url: Adresse der Beschreibung
+arazzo.editor_sources: Quellen
+arazzo.editor_step_description: Was der Schritt tut
+arazzo.editor_step_id: Schritt-ID
+arazzo.editor_steps: Schritte
+arazzo.editor_summary: Zusammenfassung
+arazzo.editor_title: Szenarien bearbeiten
+arazzo.editor_unbound: Der Quelle ist kein Service zugeordnet
+arazzo.editor_unlink: Verbindung entfernen
+arazzo.editor_workflow: Szenario
+arazzo.editor_workflow_id: Szenario-ID
+arazzo.event_broken: Schritte stimmen nicht mehr mit der Dokumentation des Services überein
+arazzo.event_restored: Die Szenarien stimmen wieder mit der Dokumentation überein.
+arazzo.events: Verlauf der Szenarien
+arazzo.graph: Graph
+arazzo.hidden_steps: Schritte ohne Zugriff
+arazzo.import_inspect_failed: Das Dokument kann nicht gelesen werden
+arazzo.import_sources_hint: Wählen Sie für jede Quellbeschreibung des Dokuments den OpenAPI-Service aus. Alle müssen zugeordnet sein.
+arazzo.import_sources_incomplete: Ordnen Sie zuerst jede Quellbeschreibung einem Service zu.
+arazzo.import_sources_title: Services, die die Szenarien aufrufen
+arazzo.inputs: Eingaben
+arazzo.link_failure: bei Fehler weiter zu
+arazzo.link_next: nächster Schritt
+arazzo.link_retry: bei Fehler wiederholen
+arazzo.link_success: bei Erfolg weiter zu
+arazzo.load_failed: Die Szenarien können nicht geladen werden
+arazzo.mermaid_copied: Das Mermaid-Diagramm wurde kopiert.
+arazzo.mermaid_copy: Als Mermaid kopieren
+arazzo.mermaid_download: Mermaid-Datei herunterladen
+arazzo.no_events: In den Services, die die Szenarien aufrufen, hat sich nichts geändert.
+arazzo.no_workflows: Das Dokument enthält keine Szenarien.
+arazzo.on_failure: Bei Fehler
+arazzo.on_success: Bei Erfolg
+arazzo.outputs: Ausgaben
+arazzo.parameters: Parameter
+arazzo.request_body: Request-Body
+arazzo.scenarios: Szenarien
+arazzo.source_change: Zuordnen zu
+arazzo.source_choose: Service auswählen...
+arazzo.source_hidden: Zugeordnet (Sie haben keinen Zugriff auf den Service)
+arazzo.source_name: Quelle
+arazzo.source_no_access: Kein Zugriff
+arazzo.source_service: Service
+arazzo.source_service_missing: Service nicht verfügbar
+arazzo.source_unbound: Nicht zugeordnet
+arazzo.sources: Quellbeschreibungen
+arazzo.state_no_access: Kein Zugriff
+arazzo.state_no_branch: Branch nicht vorhanden
+arazzo.state_ok: Gefunden
+arazzo.state_operation_missing: Operation nicht gefunden
+arazzo.state_service_missing: Service nicht verfügbar
+arazzo.step_no_access: Dieser Schritt ruft einen Service auf, auf den Sie keinen Zugriff haben.
+arazzo.step_word: Schritt
+arazzo.steps: Schritte
+arazzo.steps_word: Schritte
+arazzo.success_criteria: Erfolgskriterien
+arazzo.used_in_scenarios: In Szenarien verwendet
+arazzo.warning_no_branch_after: hat keinen Branch
+arazzo.warning_no_branch_before: Der Service
+arazzo.warning_operation_missing: Diese Schritte rufen Operationen auf, die in der aktuellen Dokumentation des Services nicht mehr vorhanden sind, Service
+arazzo.warning_service_missing: Der Quelle ist kein Service zugeordnet
+admin.spec_format: Dokumentationstyp
+admin.spec_format_choose: Typ auswählen
+admin.spec_format_hint: Der Service akzeptiert nur Dokumente dieses Typs; er kann später nicht geändert werden.
+admin.spec_format_locked: Durch die erste Version festgelegt
+nav.service_format_arazzo: Arazzo
+arazzo.scenario: Szenario
+arazzo.status: Status
+arazzo.summary: Zusammenfassung
+arazzo.graph_fullscreen: Vollbild
+arazzo.graph_fullscreen_exit: Vollbild beenden
+arazzo.copy_step_link: Link zu diesem Schritt kopieren
+admin.created: Service erstellt
+admin.token_warning: Das Token wird nicht erneut angezeigt. Kopieren Sie es jetzt; geht es verloren, kann es nur durch ein neues ersetzt werden (Token erneuern).
+breadcrumbs.home: Startseite
+labels.filter_remove: Label aus dem Filter entfernen
+mcp.token_tools: Tools
+notifications.filter_from: Von
+notifications.filter_to: Bis
+notifications.history_total: "Gesamt: {count}"
+notifications.no_deliveries_match: Keine Zustellungen entsprechen den Filtern.
+notifications.page_size: Zeilen pro Seite
+notifications.period_invalid: Das Startdatum liegt nach dem Enddatum.

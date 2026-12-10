@@ -1457,3 +1457,125 @@ endpoint.history_empty_text: пусто
 endpoint.history_no_longer_deprecated: Больше не устарело
 endpoint.history_now_deprecated: Устарело
 endpoint.history_truncated: Текст обрезан при достижении 32 КБ.
+role.admin: Администратор
+role.editor: Редактор
+role.reader: Читатель
+role.super_admin: Суперадминистратор
+arazzo.broken_steps: шаги без операции
+arazzo.calls_workflow: запускает сценарий
+arazzo.depends_on: Зависит от
+arazzo.editor_add: Добавить сценарий
+arazzo.editor_add_source: Добавить источник
+arazzo.editor_add_step: Добавить шаг
+arazzo.editor_call: Вызов
+arazzo.editor_call_operation: операции
+arazzo.editor_call_workflow: другого сценария
+arazzo.editor_choose_operation: Операция...
+arazzo.editor_choose_source: Источник...
+arazzo.editor_choose_workflow: Сценарий...
+arazzo.editor_create: Создать сценарии с нуля
+arazzo.editor_criteria: Критерии успешного выполнения (по одному условию в строке)
+arazzo.editor_description: Описание
+arazzo.editor_discard: Отменить изменения в сценариях?
+arazzo.editor_doc_title: Заголовок
+arazzo.editor_doc_version: Версия
+arazzo.editor_document: Документ
+arazzo.editor_edit: Редактировать сценарий
+arazzo.editor_graph_note: Связи на графике изменяют порядок и действия этапов.
+arazzo.editor_hint_pick_source: Щелкните шаг, с которого начинается ссылка, а затем шаг, к которому она ведёт.
+arazzo.editor_hint_pick_target: Теперь щелкните шаг или сценарий, к которому ведёт ссылка.
+arazzo.editor_json: Шаг в формате JSON (параметры, тело запроса, действия и прочее)
+arazzo.editor_json_invalid: JSON-формат шага неверный
+arazzo.editor_link: Ссылка
+arazzo.editor_move_down: Переместить вниз
+arazzo.editor_move_up: Переместить вверх
+arazzo.editor_no_access: "Вы не можете редактировать этот сценарий: он вызывает службы, к которым у вас нет доступа."
+arazzo.editor_outputs: Выходные данные (имя = выражение, по одному в строке)
+arazzo.editor_problems: Проблемы документа
+arazzo.editor_remove: Удалить
+arazzo.editor_save: Сохранить как новую версию
+arazzo.editor_saved: Сохранено.
+arazzo.editor_source_name: Название
+arazzo.editor_source_url: Адрес описания
+arazzo.editor_sources: Источники
+arazzo.editor_step_description: Что делает этот шаг
+arazzo.editor_step_id: Идентификатор шага
+arazzo.editor_steps: Шаги
+arazzo.editor_summary: Сводка
+arazzo.editor_title: Редактировать сценарии
+arazzo.editor_unbound: К источнику не привязана ни одна служба
+arazzo.editor_unlink: Удалить связь
+arazzo.editor_workflow: Сценарий
+arazzo.editor_workflow_id: Идентификатор сценария
+arazzo.event_broken: Шаги перестали соответствовать документации службы
+arazzo.event_restored: Сценарии вновь соответствуют документации.
+arazzo.events: История сценария
+arazzo.graph: График
+arazzo.hidden_steps: шаги без доступа
+arazzo.import_inspect_failed: Не удаётся прочитать документ
+arazzo.import_sources_hint: Выберите сервис OpenAPI для каждого описания источника в документе. Все они должны быть привязаны.
+arazzo.import_sources_incomplete: Сначала привяжите каждое описание источника к сервису.
+arazzo.import_sources_title: Сервисы, вызываемые сценариями
+arazzo.inputs: Входы
+arazzo.link_failure: при сбое перейти к
+arazzo.link_next: следующий шаг
+arazzo.link_retry: повторить попытку при сбое
+arazzo.link_success: при успешном выполнении перейти к
+arazzo.load_failed: Не удается загрузить сценарии
+arazzo.mermaid_copied: Диаграмма Mermaid скопирована.
+arazzo.mermaid_copy: Копировать в формате Mermaid
+arazzo.mermaid_download: Скачать файл Mermaid
+arazzo.no_events: Ничего не изменилось в сервисах, вызываемых сценариями.
+arazzo.no_workflows: В документе нет сценариев.
+arazzo.on_failure: При сбое
+arazzo.on_success: При успешном выполнении
+arazzo.outputs: Выходы
+arazzo.parameters: Параметры
+arazzo.request_body: Тело запроса
+arazzo.scenarios: Сценарии
+arazzo.source_change: Привязать к
+arazzo.source_choose: Выбрать сервис...
+arazzo.source_hidden: Привязано (у вас нет доступа к сервису)
+arazzo.source_name: Источник
+arazzo.source_no_access: Нет доступа
+arazzo.source_service: Сервис
+arazzo.source_service_missing: Сервис недоступен
+arazzo.source_unbound: Не привязано
+arazzo.sources: Описания источников
+arazzo.state_no_access: Нет доступа
+arazzo.state_no_branch: Такой ветки нет
+arazzo.state_ok: Найден
+arazzo.state_operation_missing: Операция не найдена
+arazzo.state_service_missing: Сервис недоступен
+arazzo.step_no_access: Этот шаг вызывает сервис, к которому у вас нет доступа.
+arazzo.step_word: шаг
+arazzo.steps: Шаги
+arazzo.steps_word: шаги
+arazzo.success_criteria: Критерии успеха
+arazzo.used_in_scenarios: Используется в сценариях
+arazzo.warning_no_branch_after: не имеет ветви
+arazzo.warning_no_branch_before: Сервис
+arazzo.warning_operation_missing: Эти шаги вызывают операции, которых больше нет в текущей документации сервиса, сервис
+arazzo.warning_service_missing: К источнику не привязан ни один сервис
+admin.spec_format: Тип документации
+admin.spec_format_choose: Выберите тип
+admin.spec_format_hint: Сервис принимает только документы этого типа; его нельзя будет изменить позже.
+admin.spec_format_locked: Зафиксировано в первой версии
+nav.service_format_arazzo: Arazzo
+arazzo.scenario: Сценарий
+arazzo.status: Статус
+arazzo.summary: Краткое описание
+arazzo.graph_fullscreen: Полный экран
+arazzo.graph_fullscreen_exit: Выход из полного экрана
+arazzo.copy_step_link: Скопировать ссылку на этот шаг
+admin.created: Сервис создан
+admin.token_warning: Токен больше не будет отображаться. Скопируйте его сейчас; в случае потери его можно будет заменить только новым (Обновить токен).
+breadcrumbs.home: Главная
+labels.filter_remove: Удалить метку из фильтра
+mcp.token_tools: Инструменты
+notifications.filter_from: От
+notifications.filter_to: До
+notifications.history_total: "Всего: {count}"
+notifications.no_deliveries_match: Ни одна доставка не соответствует фильтрам.
+notifications.page_size: Строк на странице
+notifications.period_invalid: Дата начала позже даты окончания.
