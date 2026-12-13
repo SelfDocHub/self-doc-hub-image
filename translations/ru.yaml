@@ -1579,3 +1579,42 @@ notifications.history_total: "Всего: {count}"
 notifications.no_deliveries_match: Ни одна доставка не соответствует фильтрам.
 notifications.page_size: Строк на странице
 notifications.period_invalid: Дата начала позже даты окончания.
+admin.integration_api: API интеграции
+button.integration_api: API интеграции
+integration.all_services_label: Все сервисы, включая созданные позже
+integration.base_url_label: Базовый URL
+integration.content_write_warning: Система может изменять описания, текстовые страницы и навигацию разрешенных сервисов. Изменения публикуются сразу и записываются в историю под именем токена.
+integration.delete_confirm: "Удалить токен \"{name}\"? Системы, использующие его, сразу потеряют доступ."
+integration.docs_read_hint: "Для чтения документации разрешенных сервисов не требуется никаких прав: это может делать любой токен."
+integration.group_docs: Документация
+integration.group_groups: Группы сервисов
+integration.group_services: Сервисы и версии
+integration.group_teams: Команды
+integration.group_users: Пользователи
+integration.limits_all_services: все сервисы
+integration.limits_rate: {count} запросов/мин на IP
+integration.max_user_role_label: Наивысшая роль пользователей, которых токен создаёт или изменяет
+integration.no_tokens: Токенов пока нет. Добавьте один, чтобы клиентская система (трекер, портал, CI) могла вызывать API интеграции.
+integration.rate_label: Запросы в минуту с одного IP-адреса
+integration.scope_content_write: "Контент: оверлеи, текстовые страницы, метки и структура"
+integration.scope_docs_history: Исторические версии и все ветки
+integration.scope_groups_delete: Удаление групп сервисов
+integration.scope_groups_read: Чтение групп сервисов
+integration.scope_groups_write: Создание и изменение групп сервисов
+integration.scope_services_delete: Удаление сервисов
+integration.scope_services_write: Создание и изменение сервисов, выдача токенов сервисов
+integration.scope_teams_delete: Удаление команд
+integration.scope_teams_read: Чтение команд
+integration.scope_teams_write: Создание и изменение команд, их участников и сервисов
+integration.scope_users_delete: Удаление пользователей
+integration.scope_users_read: Чтение информации о пользователях
+integration.scope_users_write: Создание и изменение пользователей
+integration.scope_versions_delete: Удаление версий
+integration.scope_versions_write: Загрузка версий спецификаций, выбор текущей версии
+integration.services_write_warning: Система может регистрировать сервисы и выдавать их токены; созданный ею сервис добавляется к списку сервисов данного токена.
+integration.spec_link: Спецификация OpenAPI
+integration.teams_write_warning: Система может изменять состав команды и список доступных ей сервисов, что влияет на то, что её участники могут просматривать и редактировать.
+integration.token_scopes: Права
+integration.users_write_warning: Система может создавать пользователей, изменять их роль (в пределах роли, выбранной ниже), блокировать их и сбрасывать настройки двухфакторной аутентификации. Суперадминистратора нельзя ни создать, ни изменить.
+license.feature_integration_api: API интеграции
+license.limit_max_integration_tokens: Токены API интеграции

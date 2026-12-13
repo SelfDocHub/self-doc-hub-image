@@ -1572,3 +1572,42 @@ notifications.history_total: "Total: {count}"
 notifications.no_deliveries_match: No deliveries match the filters.
 notifications.page_size: Rows per page
 notifications.period_invalid: The start date is later than the end date.
+admin.integration_api: Integration API
+button.integration_api: Integration API
+integration.all_services_label: All services, including the ones created later
+integration.base_url_label: Base URL
+integration.content_write_warning: The system can change the descriptions, text pages and navigation of the allowed services. Changes are published at once and are written to the history under the name of the token.
+integration.delete_confirm: "Delete token \"{name}\"? Systems using it lose access at once."
+integration.docs_read_hint: "Reading the documentation of the allowed services needs no right: every token can."
+integration.group_docs: Documentation
+integration.group_groups: Service groups
+integration.group_services: Services and versions
+integration.group_teams: Teams
+integration.group_users: Users
+integration.limits_all_services: all services
+integration.limits_rate: {count} req/min per IP
+integration.max_user_role_label: Highest role of the users the token creates or changes
+integration.no_tokens: No tokens yet. Add one to let a client system (tracker, portal, CI) call the integration API.
+integration.rate_label: Requests per minute from one IP address
+integration.scope_content_write: "Content: overlays, text pages, labels and structure"
+integration.scope_docs_history: Historical versions and every branch
+integration.scope_groups_delete: Delete service groups
+integration.scope_groups_read: Read service groups
+integration.scope_groups_write: Create and change service groups
+integration.scope_services_delete: Delete services
+integration.scope_services_write: Create and change services, issue service tokens
+integration.scope_teams_delete: Delete teams
+integration.scope_teams_read: Read teams
+integration.scope_teams_write: Create and change teams, their members and services
+integration.scope_users_delete: Delete users
+integration.scope_users_read: Read users
+integration.scope_users_write: Create and change users
+integration.scope_versions_delete: Delete versions
+integration.scope_versions_write: Upload specification versions, choose the current version
+integration.services_write_warning: The system can register services and issue their tokens; a service it creates is added to the services of this token.
+integration.spec_link: OpenAPI specification
+integration.teams_write_warning: The system can change who belongs to a team and which allowed services a team sees, which changes what its members can read and edit.
+integration.token_scopes: Rights
+integration.users_write_warning: The system can create users, change their role (up to the role chosen below), block them and reset their two-factor authentication. A super admin can never be created or changed.
+license.feature_integration_api: Integration API
+license.limit_max_integration_tokens: Integration API tokens

@@ -1572,3 +1572,42 @@ notifications.history_total: 总计：{count}
 notifications.no_deliveries_match: 没有符合筛选条件的投递。
 notifications.page_size: 每页行数
 notifications.period_invalid: 开始日期晚于结束日期。
+admin.integration_api: 集成 API
+button.integration_api: 集成 API
+integration.all_services_label: 所有服务，包括之后创建的服务
+integration.base_url_label: 基础 URL
+integration.content_write_warning: 系统可以更改所允许服务的描述、文本页面和导航。更改会立即发布，并以令牌的名称写入历史记录。
+integration.delete_confirm: 删除令牌“{name}”？使用该令牌的系统将立即失去访问权限。
+integration.docs_read_hint: 读取所允许服务的文档不需要任何权限：每个令牌都可以。
+integration.group_docs: 文档
+integration.group_groups: 服务组
+integration.group_services: 服务和版本
+integration.group_teams: 团队
+integration.group_users: 用户
+integration.limits_all_services: 所有服务
+integration.limits_rate: 每个 IP 每分钟 {count} 次请求
+integration.max_user_role_label: 令牌创建或更改的用户的最高角色
+integration.no_tokens: 还没有令牌。添加一个，让客户端系统（跟踪器、门户、CI）可以调用集成 API。
+integration.rate_label: 单个 IP 地址每分钟的请求数
+integration.scope_content_write: 内容：叠加层、文本页面、标记和结构
+integration.scope_docs_history: 历史版本和所有分支
+integration.scope_groups_delete: 删除服务组
+integration.scope_groups_read: 读取服务组
+integration.scope_groups_write: 创建和更改服务组
+integration.scope_services_delete: 删除服务
+integration.scope_services_write: 创建和更改服务，签发服务令牌
+integration.scope_teams_delete: 删除团队
+integration.scope_teams_read: 读取团队
+integration.scope_teams_write: 创建和更改团队及其成员和服务
+integration.scope_users_delete: 删除用户
+integration.scope_users_read: 读取用户
+integration.scope_users_write: 创建和更改用户
+integration.scope_versions_delete: 删除版本
+integration.scope_versions_write: 上传规范版本，选择当前版本
+integration.services_write_warning: 系统可以注册服务并签发其令牌；它创建的服务会被添加到此令牌的服务中。
+integration.spec_link: OpenAPI 规范
+integration.teams_write_warning: 系统可以更改谁属于某个团队以及团队可见的允许服务，从而改变其成员可以读取和编辑的内容。
+integration.token_scopes: 权限
+integration.users_write_warning: 系统可以创建用户、更改其角色（不超过下方所选角色）、封禁用户并重置其双因素认证。超级管理员永远无法被创建或更改。
+license.feature_integration_api: 集成 API
+license.limit_max_integration_tokens: 集成 API 令牌

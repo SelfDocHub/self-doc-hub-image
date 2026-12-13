@@ -1572,3 +1572,42 @@ notifications.history_total: "Gesamt: {count}"
 notifications.no_deliveries_match: Keine Zustellungen entsprechen den Filtern.
 notifications.page_size: Zeilen pro Seite
 notifications.period_invalid: Das Startdatum liegt nach dem Enddatum.
+admin.integration_api: Integrations-API
+button.integration_api: Integrations-API
+integration.all_services_label: Alle Services, auch später erstellte
+integration.base_url_label: Basis-URL
+integration.content_write_warning: Das System kann die Beschreibungen, Textseiten und die Navigation der erlaubten Services ändern. Änderungen werden sofort veröffentlicht und unter dem Namen des Tokens im Verlauf gespeichert.
+integration.delete_confirm: "Token \"{name}\" löschen? Systeme, die es verwenden, verlieren sofort den Zugriff."
+integration.docs_read_hint: "Das Lesen der Dokumentation der erlaubten Services erfordert kein Recht: Jedes Token kann es."
+integration.group_docs: Dokumentation
+integration.group_groups: Servicegruppen
+integration.group_services: Services und Versionen
+integration.group_teams: Teams
+integration.group_users: Benutzer
+integration.limits_all_services: alle Services
+integration.limits_rate: "{count} Anfragen/Min. pro IP"
+integration.max_user_role_label: Höchste Rolle der Benutzer, die das Token erstellt oder ändert
+integration.no_tokens: Noch keine Tokens. Fügen Sie eines hinzu, damit ein Clientsystem (Tracker, Portal, CI) die Integrations-API aufrufen kann.
+integration.rate_label: Anfragen pro Minute von einer IP-Adresse
+integration.scope_content_write: "Inhalte: Overlays, Textseiten, Labels und Struktur"
+integration.scope_docs_history: Historische Versionen und jeder Branch
+integration.scope_groups_delete: Servicegruppen löschen
+integration.scope_groups_read: Servicegruppen lesen
+integration.scope_groups_write: Servicegruppen erstellen und ändern
+integration.scope_services_delete: Services löschen
+integration.scope_services_write: Services erstellen und ändern, Service-Tokens ausstellen
+integration.scope_teams_delete: Teams löschen
+integration.scope_teams_read: Teams lesen
+integration.scope_teams_write: Teams, ihre Mitglieder und Services erstellen und ändern
+integration.scope_users_delete: Benutzer löschen
+integration.scope_users_read: Benutzer lesen
+integration.scope_users_write: Benutzer erstellen und ändern
+integration.scope_versions_delete: Versionen löschen
+integration.scope_versions_write: Spezifikationsversionen hochladen, aktuelle Version wählen
+integration.services_write_warning: Das System kann Services registrieren und deren Tokens ausstellen; ein von ihm erstellter Service wird den Services dieses Tokens hinzugefügt.
+integration.spec_link: OpenAPI-Spezifikation
+integration.teams_write_warning: Das System kann ändern, wer zu einem Team gehört und welche erlaubten Services ein Team sieht, und damit, was seine Mitglieder lesen und bearbeiten können.
+integration.token_scopes: Rechte
+integration.users_write_warning: Das System kann Benutzer erstellen, ihre Rolle ändern (bis zur unten gewählten Rolle), sie sperren und ihre Zwei-Faktor-Authentifizierung zurücksetzen. Ein Superadmin kann nie erstellt oder geändert werden.
+license.feature_integration_api: Integrations-API
+license.limit_max_integration_tokens: Tokens der Integrations-API

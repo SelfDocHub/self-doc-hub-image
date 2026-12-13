@@ -1572,3 +1572,42 @@ notifications.history_total: "Total: {count}"
 notifications.no_deliveries_match: Ningún envío coincide con los filtros.
 notifications.page_size: Filas por página
 notifications.period_invalid: La fecha de inicio es posterior a la fecha de fin.
+admin.integration_api: API de integración
+button.integration_api: API de integración
+integration.all_services_label: Todos los servicios, incluidos los creados más adelante
+integration.base_url_label: URL base
+integration.content_write_warning: El sistema puede cambiar las descripciones, las páginas de texto y la navegación de los servicios permitidos. Los cambios se publican de inmediato y se registran en el historial con el nombre del token.
+integration.delete_confirm: "¿Eliminar el token \"{name}\"? Los sistemas que lo usan pierden el acceso de inmediato."
+integration.docs_read_hint: "Leer la documentación de los servicios permitidos no requiere ningún permiso: cualquier token puede hacerlo."
+integration.group_docs: Documentación
+integration.group_groups: Grupos de servicios
+integration.group_services: Servicios y versiones
+integration.group_teams: Equipos
+integration.group_users: Usuarios
+integration.limits_all_services: todos los servicios
+integration.limits_rate: "{count} solicitudes/min por IP"
+integration.max_user_role_label: Rol más alto de los usuarios que el token crea o modifica
+integration.no_tokens: Aún no hay tokens. Añada uno para que un sistema cliente (tracker, portal, CI) pueda llamar a la API de integración.
+integration.rate_label: Solicitudes por minuto desde una dirección IP
+integration.scope_content_write: "Contenido: overlays, páginas de texto, marcas y estructura"
+integration.scope_docs_history: Versiones históricas y todas las ramas
+integration.scope_groups_delete: Eliminar grupos de servicios
+integration.scope_groups_read: Leer grupos de servicios
+integration.scope_groups_write: Crear y modificar grupos de servicios
+integration.scope_services_delete: Eliminar servicios
+integration.scope_services_write: Crear y modificar servicios, emitir tokens de servicio
+integration.scope_teams_delete: Eliminar equipos
+integration.scope_teams_read: Leer equipos
+integration.scope_teams_write: Crear y modificar equipos, sus miembros y servicios
+integration.scope_users_delete: Eliminar usuarios
+integration.scope_users_read: Leer usuarios
+integration.scope_users_write: Crear y modificar usuarios
+integration.scope_versions_delete: Eliminar versiones
+integration.scope_versions_write: Subir versiones de la especificación, elegir la versión actual
+integration.services_write_warning: El sistema puede registrar servicios y emitir sus tokens; un servicio que cree se añade a los servicios de este token.
+integration.spec_link: Especificación OpenAPI
+integration.teams_write_warning: El sistema puede cambiar quién pertenece a un equipo y qué servicios permitidos ve un equipo, lo que cambia lo que sus miembros pueden leer y editar.
+integration.token_scopes: Permisos
+integration.users_write_warning: El sistema puede crear usuarios, cambiar su rol (hasta el rol elegido abajo), bloquearlos y restablecer su autenticación de dos factores. Un superadministrador nunca se puede crear ni modificar.
+license.feature_integration_api: API de integración
+license.limit_max_integration_tokens: Tokens de la API de integración

@@ -1572,3 +1572,42 @@ notifications.history_total: "Total : {count}"
 notifications.no_deliveries_match: Aucun envoi ne correspond aux filtres.
 notifications.page_size: Lignes par page
 notifications.period_invalid: La date de début est postérieure à la date de fin.
+admin.integration_api: API d'intégration
+button.integration_api: API d'intégration
+integration.all_services_label: Tous les services, y compris ceux créés plus tard
+integration.base_url_label: URL de base
+integration.content_write_warning: Le système peut modifier les descriptions, les pages de texte et la navigation des services autorisés. Les modifications sont publiées immédiatement et enregistrées dans l'historique sous le nom du jeton.
+integration.delete_confirm: "Supprimer le jeton \"{name}\" ? Les systèmes qui l'utilisent perdent immédiatement l'accès."
+integration.docs_read_hint: "La lecture de la documentation des services autorisés ne nécessite aucun droit : tout jeton peut le faire."
+integration.group_docs: Documentation
+integration.group_groups: Groupes de services
+integration.group_services: Services et versions
+integration.group_teams: Équipes
+integration.group_users: Utilisateurs
+integration.limits_all_services: tous les services
+integration.limits_rate: "{count} req/min par IP"
+integration.max_user_role_label: Rôle le plus élevé des utilisateurs que le jeton crée ou modifie
+integration.no_tokens: Aucun jeton pour l'instant. Ajoutez-en un pour qu'un système client (tracker, portail, CI) puisse appeler l'API d'intégration.
+integration.rate_label: Requêtes par minute depuis une adresse IP
+integration.scope_content_write: "Contenu : overlays, pages de texte, étiquettes et structure"
+integration.scope_docs_history: Versions historiques et toutes les branches
+integration.scope_groups_delete: Supprimer des groupes de services
+integration.scope_groups_read: Lire les groupes de services
+integration.scope_groups_write: Créer et modifier des groupes de services
+integration.scope_services_delete: Supprimer des services
+integration.scope_services_write: Créer et modifier des services, émettre des jetons de service
+integration.scope_teams_delete: Supprimer des équipes
+integration.scope_teams_read: Lire les équipes
+integration.scope_teams_write: Créer et modifier des équipes, leurs membres et leurs services
+integration.scope_users_delete: Supprimer des utilisateurs
+integration.scope_users_read: Lire les utilisateurs
+integration.scope_users_write: Créer et modifier des utilisateurs
+integration.scope_versions_delete: Supprimer des versions
+integration.scope_versions_write: Téléverser des versions de la spécification, choisir la version courante
+integration.services_write_warning: Le système peut enregistrer des services et émettre leurs jetons ; un service qu'il crée est ajouté aux services de ce jeton.
+integration.spec_link: Spécification OpenAPI
+integration.teams_write_warning: Le système peut modifier qui appartient à une équipe et quels services autorisés elle voit, ce qui change ce que ses membres peuvent lire et modifier.
+integration.token_scopes: Droits
+integration.users_write_warning: Le système peut créer des utilisateurs, modifier leur rôle (jusqu'au rôle choisi ci-dessous), les bloquer et réinitialiser leur authentification à deux facteurs. Un super-admin ne peut jamais être créé ni modifié.
+license.feature_integration_api: API d'intégration
+license.limit_max_integration_tokens: Jetons de l'API d'intégration
