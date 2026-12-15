@@ -1659,3 +1659,169 @@ publish.rebuild_selected: Пересобрать выбранные
 publish.select_all_services: Выбрать все сервисы
 publish.select_service: Выбрать сервис
 site.more: Ещё
+admin.grouping: Группировка таблиц
+admin.grouping_auto: Автоматически
+admin.grouping_min: Минимальное количество таблиц в группе
+admin.grouping_none: Без групп
+admin.grouping_prefix: По префиксу имени
+admin.grouping_schema: По схеме базы данных
+admin.grouping_strip: Показывать имена без префикса группы
+admin.grouping_tablegroup: По блокам TableGroup
+admin.spec_format_dbml: База данных (DBML)
+admin.spec_format_dbml_hint: «Опубликовать схему из CI в виде простого текста:»
+dbml.big_schema: Схема содержит {count} таблиц, что слишком много для одной читаемой диаграммы. Выберите группу или просмотрите обзор групп.
+dbml.card_many_to_many: «многие ко многим»
+dbml.card_many_to_one: «многие к одному»
+dbml.card_one_to_many: «один ко многим»
+dbml.card_one_to_one: «один к одному»
+dbml.col_default: По умолчанию
+dbml.col_description: Описание
+dbml.col_flags: Атрибуты
+dbml.col_name: Имя
+dbml.col_type: Тип
+dbml.cols_all: Все столбцы
+dbml.cols_keys: Ключевые столбцы
+dbml.cols_names: Только имена
+dbml.columns: Столбцы
+dbml.columns_word: столбцы
+dbml.copy_ddl: Скопировать определение столбца
+dbml.copy_link: Скопировать ссылку на этот вид
+dbml.copy_name: Скопировать ссылку на столбец
+dbml.diagram: Диаграмма
+dbml.dir_lr: Слева направо
+dbml.dir_tb: Сверху вниз
+dbml.draw_all: Рисовать в любом случае
+dbml.enums_used: Используемые перечисления
+dbml.enums_word: перечисления
+dbml.export_png: Скачать в формате PNG
+dbml.export_svg: Скачать в формате SVG
+dbml.f_any: Любые
+dbml.f_columns: Столбцы
+dbml.f_depth: Соседние элементы до
+dbml.f_direction: Макет
+dbml.f_focus: Таблица и соседние элементы
+dbml.f_focus_tables: Таблицы
+dbml.f_groups: Группы
+dbml.f_linked: Только таблицы с связями
+dbml.f_none: Нет
+dbml.f_overview: Обзор групп
+dbml.f_prefix: Префикс имени
+dbml.f_schema: Схема базы данных
+dbml.f_text: Таблица или столбец содержит
+dbml.filters: Фильтры
+dbml.filters_reset: Сброс
+dbml.fit: Подгонка под экран
+dbml.flag_auto: Автоинкремент
+dbml.flag_fk: Внешний ключ
+dbml.flag_pk: Первичный ключ
+dbml.hidden_tables: Скрытые таблицы
+dbml.hide_table: Скрыть таблицу
+dbml.index_columns: Колонки
+dbml.index_name: Имя
+dbml.indexes: Индексы
+dbml.load_failed: Не удалось загрузить схему
+dbml.no_group: Прочее
+dbml.no_relations: У таблицы нет связей.
+dbml.no_values: У перечисления нет значений.
+dbml.not_found: Таблица или перечисление отсутствуют в данной версии схемы.
+dbml.not_used: Ни один столбец не использует это перечисление.
+dbml.nothing_matches: Ни одна таблица не соответствует фильтрам.
+dbml.on_delete: при удалении
+dbml.on_update: при обновлении
+dbml.open_diagram: Открыть диаграмму
+dbml.open_table: Открыть таблицу
+dbml.print: Печать
+dbml.referenced_by: Ссылается на
+dbml.references: Ссылки
+dbml.rel_actions: Действия
+dbml.rel_cardinality: Отношение
+dbml.rel_columns: Колонки
+dbml.rel_table: Таблица
+dbml.relations: Отношения
+dbml.relations_word: отношения
+dbml.schema_title: Диаграмма схемы
+dbml.show_all_hidden: Показать всё
+dbml.show_neighbors: Показать с соседями
+dbml.show_on_diagram: На диаграмме
+dbml.show_table: Показать таблицу ещё раз
+dbml.tables_word: таблицы
+dbml.text_view: Таблицы и отношения в текстовом виде
+dbml.too_many: Фильтры оставляют {count} таблиц — это слишком много для одной читаемой диаграммы. Сузьте выбор.
+dbml.used_by: Используется
+dbml.values: Значения
+dbml.zoom_in: Увеличить масштаб
+dbml.zoom_out: Уменьшить масштаб
+export.doc.dbml_alias: Псевдоним
+export.doc.dbml_columns: Колонки
+export.doc.dbml_indexes: Индексы
+export.doc.dbml_related: Связанная таблица
+export.doc.dbml_relations: Связи
+export.doc.dbml_values: Значения
+export.doc.in_column: столбец
+export.doc.in_value: значение
+nav.service_format_dbml: DBML
+site.dbml_alias: Псевдоним
+site.dbml_card_many_to_many: «многие ко многим»
+site.dbml_card_many_to_one: «многие к одному»
+site.dbml_card_one_to_many: «один ко многим»
+site.dbml_card_one_to_one: «один к одному»
+site.dbml_cardinality: Связь
+site.dbml_columns: Колонки
+site.dbml_default: по умолчанию
+site.dbml_diagram: Диаграмма
+site.dbml_draw_anyway: Рисовать в любом случае
+site.dbml_enum: Перечисление
+site.dbml_export_svg: Скачать SVG
+site.dbml_f_cols_all: Все колонки
+site.dbml_f_cols_keys: Ключевые колонки
+site.dbml_f_cols_names: Только имена
+site.dbml_f_columns: Столбцы
+site.dbml_f_depth: Соседи до
+site.dbml_f_dir_lr: Слева направо
+site.dbml_f_dir_tb: Сверху вниз
+site.dbml_f_direction: Макет
+site.dbml_f_focus: Таблица и соседние элементы
+site.dbml_f_groups: Группы
+site.dbml_f_linked: Только таблицы с связями
+site.dbml_f_none: Нет
+site.dbml_f_overview: Обзор групп
+site.dbml_f_prefix: Префикс имени
+site.dbml_f_reset: Сброс
+site.dbml_f_text: Таблица или столбец содержит
+site.dbml_filters: Фильтры
+site.dbml_fit: Подогнать под экран
+site.dbml_increment: Автоматическое увеличение
+site.dbml_index_columns: Столбцы
+site.dbml_indexes: Индексы
+site.dbml_loading: Рисование диаграммы…
+site.dbml_neighbors: Соседние
+site.dbml_no_match: Ни одна таблица не соответствует фильтрам
+site.dbml_no_script: Для диаграммы требуется JavaScript; таблицы и их связи перечислены ниже.
+site.dbml_not_null: не нулевое значение
+site.dbml_not_published: Не опубликовано
+site.dbml_on_delete: При удалении
+site.dbml_on_update: При обновлении
+site.dbml_open_table: Открыть таблицу
+site.dbml_other_group: Прочее
+site.dbml_pk: Первичный ключ
+site.dbml_referenced_by: Ссылается на
+site.dbml_references: Ссылки
+site.dbml_related_table: Связанная таблица
+site.dbml_relations_list: Связи
+site.dbml_schema: Схема
+site.dbml_schema_title: Схема базы данных
+site.dbml_table: Таблица
+site.dbml_tables_count: {count} таблиц
+site.dbml_tables_list: Таблицы
+site.dbml_too_big: Схема содержит {count} таблиц — это слишком много для одной удобной для чтения диаграммы. Выберите группу или просмотрите обзор групп.
+site.dbml_unique: уникальный
+site.dbml_values: Значения
+site.dbml_zoom_in: Увеличить масштаб
+site.dbml_zoom_out: Уменьшить масштаб
+button.export_source_dbml: Экспортировать исходный код DBML
+button.export_sql: Экспортировать в формате SQL
+dbml.sql_dialect: Диалект SQL
+dbml.sql_failed: Не удаётся записать SQL
+dbml.sql_loading: Запись SQL…
+dbml.sql_pick_dialect: Выберите базу данных для файла SQL
+dbml.sql_title: SQL

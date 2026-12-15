@@ -1652,3 +1652,169 @@ publish.rebuild_selected: Rebuild selected
 publish.select_all_services: Select all services
 publish.select_service: Select the service
 site.more: More
+admin.grouping: Grouping of tables
+admin.grouping_auto: Automatic
+admin.grouping_min: Smallest number of tables in a group
+admin.grouping_none: No groups
+admin.grouping_prefix: By name prefix
+admin.grouping_schema: By database schema
+admin.grouping_strip: Show names without the prefix of the group
+admin.grouping_tablegroup: By TableGroup blocks
+admin.spec_format_dbml: Database (DBML)
+admin.spec_format_dbml_hint: "Publish the schema from CI as plain text:"
+dbml.big_schema: The schema has {count} tables, too many for one readable diagram. Choose a group, or look at the groups overview.
+dbml.card_many_to_many: many to many
+dbml.card_many_to_one: many to one
+dbml.card_one_to_many: one to many
+dbml.card_one_to_one: one to one
+dbml.col_default: Default
+dbml.col_description: Description
+dbml.col_flags: Attributes
+dbml.col_name: Name
+dbml.col_type: Type
+dbml.cols_all: All columns
+dbml.cols_keys: Key columns
+dbml.cols_names: Names only
+dbml.columns: Columns
+dbml.columns_word: columns
+dbml.copy_ddl: Copy the column definition
+dbml.copy_link: Copy the link to this view
+dbml.copy_name: Copy the link to the column
+dbml.diagram: Diagram
+dbml.dir_lr: Left to right
+dbml.dir_tb: Top to bottom
+dbml.draw_all: Draw anyway
+dbml.enums_used: Enums used
+dbml.enums_word: enums
+dbml.export_png: Download as PNG
+dbml.export_svg: Download as SVG
+dbml.f_any: Any
+dbml.f_columns: Columns
+dbml.f_depth: Neighbors up to
+dbml.f_direction: Layout
+dbml.f_focus: Table and its neighbors
+dbml.f_focus_tables: Tables
+dbml.f_groups: Groups
+dbml.f_linked: Only tables with relations
+dbml.f_none: None
+dbml.f_overview: Groups overview
+dbml.f_prefix: Name prefix
+dbml.f_schema: Database schema
+dbml.f_text: Table or column contains
+dbml.filters: Filters
+dbml.filters_reset: Reset
+dbml.fit: Fit to the screen
+dbml.flag_auto: Auto increment
+dbml.flag_fk: Foreign key
+dbml.flag_pk: Primary key
+dbml.hidden_tables: Hidden tables
+dbml.hide_table: Hide the table
+dbml.index_columns: Columns
+dbml.index_name: Name
+dbml.indexes: Indexes
+dbml.load_failed: The schema cannot be loaded
+dbml.no_group: Other
+dbml.no_relations: The table has no relations.
+dbml.no_values: The enum has no values.
+dbml.not_found: The table or enum is not in this version of the schema.
+dbml.not_used: No column uses this enum.
+dbml.nothing_matches: No table matches the filters.
+dbml.on_delete: on delete
+dbml.on_update: on update
+dbml.open_diagram: Open the diagram
+dbml.open_table: Open the table
+dbml.print: Print
+dbml.referenced_by: Referenced by
+dbml.references: References
+dbml.rel_actions: Actions
+dbml.rel_cardinality: Relation
+dbml.rel_columns: Columns
+dbml.rel_table: Table
+dbml.relations: Relations
+dbml.relations_word: relations
+dbml.schema_title: Schema diagram
+dbml.show_all_hidden: Show all
+dbml.show_neighbors: Show with neighbors
+dbml.show_on_diagram: On the diagram
+dbml.show_table: Show the table again
+dbml.tables_word: tables
+dbml.text_view: Tables and relations as text
+dbml.too_many: The filters leave {count} tables, too many for one readable diagram. Narrow them down.
+dbml.used_by: Used by
+dbml.values: Values
+dbml.zoom_in: Zoom in
+dbml.zoom_out: Zoom out
+export.doc.dbml_alias: Alias
+export.doc.dbml_columns: Columns
+export.doc.dbml_indexes: Indexes
+export.doc.dbml_related: Related table
+export.doc.dbml_relations: Relations
+export.doc.dbml_values: Values
+export.doc.in_column: column
+export.doc.in_value: value
+nav.service_format_dbml: DBML
+site.dbml_alias: Alias
+site.dbml_card_many_to_many: many to many
+site.dbml_card_many_to_one: many to one
+site.dbml_card_one_to_many: one to many
+site.dbml_card_one_to_one: one to one
+site.dbml_cardinality: Relation
+site.dbml_columns: Columns
+site.dbml_default: default
+site.dbml_diagram: Diagram
+site.dbml_draw_anyway: Draw anyway
+site.dbml_enum: Enum
+site.dbml_export_svg: Download SVG
+site.dbml_f_cols_all: All columns
+site.dbml_f_cols_keys: Key columns
+site.dbml_f_cols_names: Names only
+site.dbml_f_columns: Columns
+site.dbml_f_depth: Neighbors up to
+site.dbml_f_dir_lr: Left to right
+site.dbml_f_dir_tb: Top to bottom
+site.dbml_f_direction: Layout
+site.dbml_f_focus: Table and its neighbors
+site.dbml_f_groups: Groups
+site.dbml_f_linked: Only tables with relations
+site.dbml_f_none: None
+site.dbml_f_overview: Groups overview
+site.dbml_f_prefix: Name prefix
+site.dbml_f_reset: Reset
+site.dbml_f_text: Table or column contains
+site.dbml_filters: Filters
+site.dbml_fit: Fit to the screen
+site.dbml_increment: auto increment
+site.dbml_index_columns: Columns
+site.dbml_indexes: Indexes
+site.dbml_loading: Drawing the diagram…
+site.dbml_neighbors: Neighbors
+site.dbml_no_match: No table matches the filters
+site.dbml_no_script: The diagram needs JavaScript; the tables and their relations are listed below.
+site.dbml_not_null: not null
+site.dbml_not_published: Not published
+site.dbml_on_delete: On delete
+site.dbml_on_update: On update
+site.dbml_open_table: Open the table
+site.dbml_other_group: Other
+site.dbml_pk: PK
+site.dbml_referenced_by: Referenced by
+site.dbml_references: References
+site.dbml_related_table: Related table
+site.dbml_relations_list: Relations
+site.dbml_schema: Schema
+site.dbml_schema_title: Database schema
+site.dbml_table: Table
+site.dbml_tables_count: {count} tables
+site.dbml_tables_list: Tables
+site.dbml_too_big: The schema has {count} tables, too many for one readable diagram. Choose a group, or look at the groups overview.
+site.dbml_unique: unique
+site.dbml_values: Values
+site.dbml_zoom_in: Zoom in
+site.dbml_zoom_out: Zoom out
+button.export_source_dbml: Export the DBML source
+button.export_sql: Export as SQL
+dbml.sql_dialect: SQL dialect
+dbml.sql_failed: The SQL cannot be written
+dbml.sql_loading: Writing the SQL…
+dbml.sql_pick_dialect: Choose the database for the SQL file
+dbml.sql_title: SQL

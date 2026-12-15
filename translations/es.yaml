@@ -1652,3 +1652,169 @@ publish.rebuild_selected: Reconstruir seleccionados
 publish.select_all_services: Seleccionar todos los servicios
 publish.select_service: Seleccionar el servicio
 site.more: Más
+admin.grouping: Agrupación de tablas
+admin.grouping_auto: Automática
+admin.grouping_min: Número mínimo de tablas en un grupo
+admin.grouping_none: Sin grupos
+admin.grouping_prefix: Por prefijo del nombre
+admin.grouping_schema: Por esquema de la base de datos
+admin.grouping_strip: Mostrar los nombres sin el prefijo del grupo
+admin.grouping_tablegroup: Por bloques TableGroup
+admin.spec_format_dbml: Base de datos (DBML)
+admin.spec_format_dbml_hint: "Publique el esquema desde CI como texto plano:"
+dbml.big_schema: El esquema tiene {count} tablas, demasiadas para un diagrama legible. Elija un grupo o consulte la vista general de grupos.
+dbml.card_many_to_many: muchos a muchos
+dbml.card_many_to_one: muchos a uno
+dbml.card_one_to_many: uno a muchos
+dbml.card_one_to_one: uno a uno
+dbml.col_default: Valor predeterminado
+dbml.col_description: Descripción
+dbml.col_flags: Atributos
+dbml.col_name: Nombre
+dbml.col_type: Tipo
+dbml.cols_all: Todas las columnas
+dbml.cols_keys: Columnas clave
+dbml.cols_names: Solo nombres
+dbml.columns: Columnas
+dbml.columns_word: columnas
+dbml.copy_ddl: Copiar la definición de la columna
+dbml.copy_link: Copiar el enlace a esta vista
+dbml.copy_name: Copiar el enlace a la columna
+dbml.diagram: Diagrama
+dbml.dir_lr: De izquierda a derecha
+dbml.dir_tb: De arriba abajo
+dbml.draw_all: Dibujar de todos modos
+dbml.enums_used: Enums usados
+dbml.enums_word: enums
+dbml.export_png: Descargar como PNG
+dbml.export_svg: Descargar como SVG
+dbml.f_any: Cualquiera
+dbml.f_columns: Columnas
+dbml.f_depth: Vecinas hasta
+dbml.f_direction: Disposición
+dbml.f_focus: Tabla y sus vecinas
+dbml.f_focus_tables: Tablas
+dbml.f_groups: Grupos
+dbml.f_linked: Solo tablas con relaciones
+dbml.f_none: Ninguna
+dbml.f_overview: Vista general de grupos
+dbml.f_prefix: Prefijo del nombre
+dbml.f_schema: Esquema de la base de datos
+dbml.f_text: La tabla o la columna contiene
+dbml.filters: Filtros
+dbml.filters_reset: Restablecer
+dbml.fit: Ajustar a la pantalla
+dbml.flag_auto: Autoincremento
+dbml.flag_fk: Clave foránea
+dbml.flag_pk: Clave primaria
+dbml.hidden_tables: Tablas ocultas
+dbml.hide_table: Ocultar la tabla
+dbml.index_columns: Columnas
+dbml.index_name: Nombre
+dbml.indexes: Índices
+dbml.load_failed: No se puede cargar el esquema
+dbml.no_group: Otras
+dbml.no_relations: La tabla no tiene relaciones.
+dbml.no_values: El enum no tiene valores.
+dbml.not_found: La tabla o el enum no está en esta versión del esquema.
+dbml.not_used: Ninguna columna usa este enum.
+dbml.nothing_matches: Ninguna tabla coincide con los filtros.
+dbml.on_delete: al eliminar
+dbml.on_update: al actualizar
+dbml.open_diagram: Abrir el diagrama
+dbml.open_table: Abrir la tabla
+dbml.print: Imprimir
+dbml.referenced_by: Referenciada por
+dbml.references: Referencias
+dbml.rel_actions: Acciones
+dbml.rel_cardinality: Relación
+dbml.rel_columns: Columnas
+dbml.rel_table: Tabla
+dbml.relations: Relaciones
+dbml.relations_word: relaciones
+dbml.schema_title: Diagrama del esquema
+dbml.show_all_hidden: Mostrar todas
+dbml.show_neighbors: Mostrar con vecinas
+dbml.show_on_diagram: En el diagrama
+dbml.show_table: Volver a mostrar la tabla
+dbml.tables_word: tablas
+dbml.text_view: Tablas y relaciones como texto
+dbml.too_many: Los filtros dejan {count} tablas, demasiadas para un diagrama legible. Redúzcalas más.
+dbml.used_by: Usado por
+dbml.values: Valores
+dbml.zoom_in: Acercar
+dbml.zoom_out: Alejar
+export.doc.dbml_alias: Alias
+export.doc.dbml_columns: Columnas
+export.doc.dbml_indexes: Índices
+export.doc.dbml_related: Tabla relacionada
+export.doc.dbml_relations: Relaciones
+export.doc.dbml_values: Valores
+export.doc.in_column: columna
+export.doc.in_value: valor
+nav.service_format_dbml: DBML
+site.dbml_alias: Alias
+site.dbml_card_many_to_many: muchos a muchos
+site.dbml_card_many_to_one: muchos a uno
+site.dbml_card_one_to_many: uno a muchos
+site.dbml_card_one_to_one: uno a uno
+site.dbml_cardinality: Relación
+site.dbml_columns: Columnas
+site.dbml_default: predeterminado
+site.dbml_diagram: Diagrama
+site.dbml_draw_anyway: Dibujar de todos modos
+site.dbml_enum: Enum
+site.dbml_export_svg: Descargar SVG
+site.dbml_f_cols_all: Todas las columnas
+site.dbml_f_cols_keys: Columnas clave
+site.dbml_f_cols_names: Solo nombres
+site.dbml_f_columns: Columnas
+site.dbml_f_depth: Vecinas hasta
+site.dbml_f_dir_lr: De izquierda a derecha
+site.dbml_f_dir_tb: De arriba abajo
+site.dbml_f_direction: Disposición
+site.dbml_f_focus: Tabla y sus vecinas
+site.dbml_f_groups: Grupos
+site.dbml_f_linked: Solo tablas con relaciones
+site.dbml_f_none: Ninguna
+site.dbml_f_overview: Vista general de grupos
+site.dbml_f_prefix: Prefijo del nombre
+site.dbml_f_reset: Restablecer
+site.dbml_f_text: La tabla o la columna contiene
+site.dbml_filters: Filtros
+site.dbml_fit: Ajustar a la pantalla
+site.dbml_increment: autoincremento
+site.dbml_index_columns: Columnas
+site.dbml_indexes: Índices
+site.dbml_loading: Dibujando el diagrama…
+site.dbml_neighbors: Vecinas
+site.dbml_no_match: Ninguna tabla coincide con los filtros
+site.dbml_no_script: El diagrama necesita JavaScript; las tablas y sus relaciones se enumeran a continuación.
+site.dbml_not_null: not null
+site.dbml_not_published: No publicado
+site.dbml_on_delete: Al eliminar
+site.dbml_on_update: Al actualizar
+site.dbml_open_table: Abrir la tabla
+site.dbml_other_group: Otras
+site.dbml_pk: PK
+site.dbml_referenced_by: Referenciada por
+site.dbml_references: Referencias
+site.dbml_related_table: Tabla relacionada
+site.dbml_relations_list: Relaciones
+site.dbml_schema: Esquema
+site.dbml_schema_title: Esquema de la base de datos
+site.dbml_table: Tabla
+site.dbml_tables_count: "{count} tablas"
+site.dbml_tables_list: Tablas
+site.dbml_too_big: El esquema tiene {count} tablas, demasiadas para un diagrama legible. Elija un grupo o consulte la vista general de grupos.
+site.dbml_unique: unique
+site.dbml_values: Valores
+site.dbml_zoom_in: Acercar
+site.dbml_zoom_out: Alejar
+button.export_source_dbml: Exportar el origen DBML
+button.export_sql: Exportar como SQL
+dbml.sql_dialect: Dialecto SQL
+dbml.sql_failed: No se puede generar el SQL
+dbml.sql_loading: Generando el SQL…
+dbml.sql_pick_dialect: Elija la base de datos para el archivo SQL
+dbml.sql_title: SQL

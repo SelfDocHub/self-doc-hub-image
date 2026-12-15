@@ -1652,3 +1652,169 @@ publish.rebuild_selected: 重新构建所选项
 publish.select_all_services: 选择所有服务
 publish.select_service: 选择该服务
 site.more: 更多
+admin.grouping: 表的分组
+admin.grouping_auto: 自动
+admin.grouping_min: 一个分组中表的最小数量
+admin.grouping_none: 不分组
+admin.grouping_prefix: 按名称前缀
+admin.grouping_schema: 按数据库模式
+admin.grouping_strip: 显示不带分组前缀的名称
+admin.grouping_tablegroup: 按 TableGroup 块
+admin.spec_format_dbml: 数据库 (DBML)
+admin.spec_format_dbml_hint: 在 CI 中以纯文本发布模式：
+dbml.big_schema: 该模式有 {count} 张表，对于一张可读的图表来说太多了。请选择一个分组，或查看分组总览。
+dbml.card_many_to_many: 多对多
+dbml.card_many_to_one: 多对一
+dbml.card_one_to_many: 一对多
+dbml.card_one_to_one: 一对一
+dbml.col_default: 默认值
+dbml.col_description: 描述
+dbml.col_flags: 属性
+dbml.col_name: 名称
+dbml.col_type: 类型
+dbml.cols_all: 所有列
+dbml.cols_keys: 键列
+dbml.cols_names: 仅名称
+dbml.columns: 列
+dbml.columns_word: 列
+dbml.copy_ddl: 复制列定义
+dbml.copy_link: 复制此视图的链接
+dbml.copy_name: 复制该列的链接
+dbml.diagram: 关系图
+dbml.dir_lr: 从左到右
+dbml.dir_tb: 从上到下
+dbml.draw_all: 仍然绘制
+dbml.enums_used: 使用的枚举
+dbml.enums_word: 个枚举
+dbml.export_png: 下载为 PNG
+dbml.export_svg: 下载为 SVG
+dbml.f_any: 任意
+dbml.f_columns: 列
+dbml.f_depth: 相邻表层数
+dbml.f_direction: 布局
+dbml.f_focus: 表及其相邻表
+dbml.f_focus_tables: 表
+dbml.f_groups: 分组
+dbml.f_linked: 仅有关系的表
+dbml.f_none: 无
+dbml.f_overview: 分组总览
+dbml.f_prefix: 名称前缀
+dbml.f_schema: 数据库模式
+dbml.f_text: 表或列包含
+dbml.filters: 筛选
+dbml.filters_reset: 重置
+dbml.fit: 适应屏幕
+dbml.flag_auto: 自增
+dbml.flag_fk: 外键
+dbml.flag_pk: 主键
+dbml.hidden_tables: 已隐藏的表
+dbml.hide_table: 隐藏该表
+dbml.index_columns: 列
+dbml.index_name: 名称
+dbml.indexes: 索引
+dbml.load_failed: 无法加载该模式
+dbml.no_group: 其他
+dbml.no_relations: 该表没有关系。
+dbml.no_values: 该枚举没有值。
+dbml.not_found: 此版本的模式中没有该表或枚举。
+dbml.not_used: 没有列使用此枚举。
+dbml.nothing_matches: 没有表符合筛选条件。
+dbml.on_delete: 删除时
+dbml.on_update: 更新时
+dbml.open_diagram: 打开关系图
+dbml.open_table: 打开该表
+dbml.print: 打印
+dbml.referenced_by: 被引用于
+dbml.references: 引用
+dbml.rel_actions: 操作
+dbml.rel_cardinality: 关系
+dbml.rel_columns: 列
+dbml.rel_table: 表
+dbml.relations: 关系
+dbml.relations_word: 个关系
+dbml.schema_title: 模式关系图
+dbml.show_all_hidden: 全部显示
+dbml.show_neighbors: 连同相邻表显示
+dbml.show_on_diagram: 在关系图中
+dbml.show_table: 重新显示该表
+dbml.tables_word: 张表
+dbml.text_view: 以文本显示表和关系
+dbml.too_many: 筛选后仍有 {count} 张表，对于一张可读的图表来说太多了。请进一步缩小范围。
+dbml.used_by: 使用方
+dbml.values: 值
+dbml.zoom_in: 放大
+dbml.zoom_out: 缩小
+export.doc.dbml_alias: 别名
+export.doc.dbml_columns: 列
+export.doc.dbml_indexes: 索引
+export.doc.dbml_related: 关联表
+export.doc.dbml_relations: 关系
+export.doc.dbml_values: 值
+export.doc.in_column: 列
+export.doc.in_value: 值
+nav.service_format_dbml: DBML
+site.dbml_alias: 别名
+site.dbml_card_many_to_many: 多对多
+site.dbml_card_many_to_one: 多对一
+site.dbml_card_one_to_many: 一对多
+site.dbml_card_one_to_one: 一对一
+site.dbml_cardinality: 关系
+site.dbml_columns: 列
+site.dbml_default: 默认值
+site.dbml_diagram: 关系图
+site.dbml_draw_anyway: 仍然绘制
+site.dbml_enum: 枚举
+site.dbml_export_svg: 下载 SVG
+site.dbml_f_cols_all: 所有列
+site.dbml_f_cols_keys: 键列
+site.dbml_f_cols_names: 仅名称
+site.dbml_f_columns: 列
+site.dbml_f_depth: 相邻表层数
+site.dbml_f_dir_lr: 从左到右
+site.dbml_f_dir_tb: 从上到下
+site.dbml_f_direction: 布局
+site.dbml_f_focus: 表及其相邻表
+site.dbml_f_groups: 分组
+site.dbml_f_linked: 仅有关系的表
+site.dbml_f_none: 无
+site.dbml_f_overview: 分组总览
+site.dbml_f_prefix: 名称前缀
+site.dbml_f_reset: 重置
+site.dbml_f_text: 表或列包含
+site.dbml_filters: 筛选
+site.dbml_fit: 适应屏幕
+site.dbml_increment: 自增
+site.dbml_index_columns: 列
+site.dbml_indexes: 索引
+site.dbml_loading: 正在绘制关系图…
+site.dbml_neighbors: 相邻表
+site.dbml_no_match: 没有表符合筛选条件
+site.dbml_no_script: 关系图需要 JavaScript；下方列出了这些表及其关系。
+site.dbml_not_null: 非空
+site.dbml_not_published: 未发布
+site.dbml_on_delete: 删除时
+site.dbml_on_update: 更新时
+site.dbml_open_table: 打开该表
+site.dbml_other_group: 其他
+site.dbml_pk: PK
+site.dbml_referenced_by: 被引用于
+site.dbml_references: 引用
+site.dbml_related_table: 关联表
+site.dbml_relations_list: 关系
+site.dbml_schema: 模式
+site.dbml_schema_title: 数据库模式
+site.dbml_table: 表
+site.dbml_tables_count: "{count} 张表"
+site.dbml_tables_list: 表
+site.dbml_too_big: 该模式有 {count} 张表，对于一张可读的图表来说太多了。请选择一个分组，或查看分组总览。
+site.dbml_unique: 唯一
+site.dbml_values: 值
+site.dbml_zoom_in: 放大
+site.dbml_zoom_out: 缩小
+button.export_source_dbml: 导出 DBML 源文件
+button.export_sql: 导出为 SQL
+dbml.sql_dialect: SQL 方言
+dbml.sql_failed: 无法生成 SQL
+dbml.sql_loading: 正在生成 SQL…
+dbml.sql_pick_dialect: 选择 SQL 文件所用的数据库
+dbml.sql_title: SQL
