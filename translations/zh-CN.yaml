@@ -1611,3 +1611,44 @@ integration.token_scopes: 权限
 integration.users_write_warning: 系统可以创建用户、更改其角色（不超过下方所选角色）、封禁用户并重置其双因素认证。超级管理员永远无法被创建或更改。
 license.feature_integration_api: 集成 API
 license.limit_max_integration_tokens: 集成 API 令牌
+publish.display_breadcrumbs: 显示面包屑导航
+publish.display_collapsed: 默认折叠
+publish.display_collapsible: 服务可以在菜单中折叠
+publish.display_labels: 显示标记
+publish.display_labels_hint: 标记会在版本重新构建后出现在站点上：在此之前，标记的更改不会显示。
+publish.display_readonly_hint: 当前无法更改该版本。
+publish.service_settings: 服务的显示设置
+site.action_end: 结束工作流
+site.action_goto: 转到
+site.action_retry: 重试
+site.breadcrumbs: 面包屑导航
+site.collapse_service: 折叠服务
+site.expand_service: 展开服务
+site.label_empty: 没有内容带有此标记
+site.label_items: 带有标记 {label} 的资料
+site.labels: 标记
+site.step_not_published: 未发布
+site.step_on_failure: 失败时
+site.step_on_success: 成功时
+site.step_operation: 操作
+site.step_outputs: 输出
+site.step_parameters: 参数
+site.step_request_body: 请求体
+site.step_success_criteria: 成功条件
+site.step_value: 值
+site.step_workflow: 工作流
+site.theme: 主题
+site.theme_auto: 跟随系统
+site.used_in_workflows: 在工作流中使用
+site.workflow: 工作流
+site.workflow_depends_on: 依赖于
+site.workflow_graph: 示意图
+site.workflow_inputs: 输入
+site.workflow_outputs: 输出
+site.workflow_steps: 步骤
+publish.rebuild_done: 所选服务已重新构建并再次发布。
+publish.rebuild_hint: 根据当前文档、叠加层和标记重新构建所选服务。
+publish.rebuild_selected: 重新构建所选项
+publish.select_all_services: 选择所有服务
+publish.select_service: 选择该服务
+site.more: 更多

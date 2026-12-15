@@ -1611,3 +1611,44 @@ integration.token_scopes: Rights
 integration.users_write_warning: The system can create users, change their role (up to the role chosen below), block them and reset their two-factor authentication. A super admin can never be created or changed.
 license.feature_integration_api: Integration API
 license.limit_max_integration_tokens: Integration API tokens
+publish.display_breadcrumbs: Show breadcrumbs
+publish.display_collapsed: Collapsed by default
+publish.display_collapsible: The service can be collapsed in the menu
+publish.display_labels: Show labels
+publish.display_labels_hint: "Labels reach the site when the version is rebuilt: a change of labels does not show until then."
+publish.display_readonly_hint: The version cannot be changed now.
+publish.service_settings: Display settings of the service
+site.action_end: End the workflow
+site.action_goto: Go to
+site.action_retry: Retry
+site.breadcrumbs: Breadcrumbs
+site.collapse_service: Collapse the service
+site.expand_service: Expand the service
+site.label_empty: Nothing is labelled with this label
+site.label_items: Materials with the label {label}
+site.labels: Labels
+site.step_not_published: Not published
+site.step_on_failure: On failure
+site.step_on_success: On success
+site.step_operation: Operation
+site.step_outputs: Outputs
+site.step_parameters: Parameters
+site.step_request_body: Request body
+site.step_success_criteria: Success criteria
+site.step_value: Value
+site.step_workflow: Workflow
+site.theme: Theme
+site.theme_auto: System
+site.used_in_workflows: Used in workflows
+site.workflow: Workflow
+site.workflow_depends_on: Depends on
+site.workflow_graph: Scheme
+site.workflow_inputs: Inputs
+site.workflow_outputs: Outputs
+site.workflow_steps: Steps
+publish.rebuild_done: The selected services were rebuilt and published again.
+publish.rebuild_hint: Builds the selected services again from the current documentation, overlays and labels.
+publish.rebuild_selected: Rebuild selected
+publish.select_all_services: Select all services
+publish.select_service: Select the service
+site.more: More

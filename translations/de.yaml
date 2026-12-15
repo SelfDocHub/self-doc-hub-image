@@ -1611,3 +1611,44 @@ integration.token_scopes: Rechte
 integration.users_write_warning: Das System kann Benutzer erstellen, ihre Rolle ändern (bis zur unten gewählten Rolle), sie sperren und ihre Zwei-Faktor-Authentifizierung zurücksetzen. Ein Superadmin kann nie erstellt oder geändert werden.
 license.feature_integration_api: Integrations-API
 license.limit_max_integration_tokens: Tokens der Integrations-API
+publish.display_breadcrumbs: Brotkrumennavigation anzeigen
+publish.display_collapsed: Standardmäßig eingeklappt
+publish.display_collapsible: Der Service kann im Menü eingeklappt werden
+publish.display_labels: Labels anzeigen
+publish.display_labels_hint: "Labels erscheinen auf der Website, wenn die Version neu erstellt wird: Eine Änderung der Labels ist bis dahin nicht sichtbar."
+publish.display_readonly_hint: Die Version kann derzeit nicht geändert werden.
+publish.service_settings: Anzeigeeinstellungen des Services
+site.action_end: Workflow beenden
+site.action_goto: Weiter zu
+site.action_retry: Erneut versuchen
+site.breadcrumbs: Brotkrumennavigation
+site.collapse_service: Service einklappen
+site.expand_service: Service ausklappen
+site.label_empty: Nichts ist mit diesem Label versehen
+site.label_items: Materialien mit dem Label {label}
+site.labels: Labels
+site.step_not_published: Nicht veröffentlicht
+site.step_on_failure: Bei Fehler
+site.step_on_success: Bei Erfolg
+site.step_operation: Operation
+site.step_outputs: Ausgaben
+site.step_parameters: Parameter
+site.step_request_body: Request-Body
+site.step_success_criteria: Erfolgskriterien
+site.step_value: Wert
+site.step_workflow: Workflow
+site.theme: Design
+site.theme_auto: System
+site.used_in_workflows: In Workflows verwendet
+site.workflow: Workflow
+site.workflow_depends_on: Hängt ab von
+site.workflow_graph: Schema
+site.workflow_inputs: Eingaben
+site.workflow_outputs: Ausgaben
+site.workflow_steps: Schritte
+publish.rebuild_done: Die ausgewählten Services wurden neu erstellt und erneut veröffentlicht.
+publish.rebuild_hint: Erstellt die ausgewählten Services aus der aktuellen Dokumentation, den Overlays und den Labels neu.
+publish.rebuild_selected: Ausgewählte neu erstellen
+publish.select_all_services: Alle Services auswählen
+publish.select_service: Service auswählen
+site.more: Mehr

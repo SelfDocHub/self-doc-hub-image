@@ -1611,3 +1611,44 @@ integration.token_scopes: Droits
 integration.users_write_warning: Le système peut créer des utilisateurs, modifier leur rôle (jusqu'au rôle choisi ci-dessous), les bloquer et réinitialiser leur authentification à deux facteurs. Un super-admin ne peut jamais être créé ni modifié.
 license.feature_integration_api: API d'intégration
 license.limit_max_integration_tokens: Jetons de l'API d'intégration
+publish.display_breadcrumbs: Afficher le fil d'Ariane
+publish.display_collapsed: Replié par défaut
+publish.display_collapsible: Le service peut être replié dans le menu
+publish.display_labels: Afficher les étiquettes
+publish.display_labels_hint: "Les étiquettes arrivent sur le site lors de la reconstruction de la version : une modification des étiquettes n'est pas visible avant."
+publish.display_readonly_hint: La version ne peut pas être modifiée pour le moment.
+publish.service_settings: Paramètres d'affichage du service
+site.action_end: Terminer le workflow
+site.action_goto: Aller à
+site.action_retry: Réessayer
+site.breadcrumbs: Fil d'Ariane
+site.collapse_service: Replier le service
+site.expand_service: Déplier le service
+site.label_empty: Rien n'a cette étiquette
+site.label_items: Contenus avec l'étiquette {label}
+site.labels: Étiquettes
+site.step_not_published: Non publié
+site.step_on_failure: En cas d'échec
+site.step_on_success: En cas de succès
+site.step_operation: Opération
+site.step_outputs: Sorties
+site.step_parameters: Paramètres
+site.step_request_body: Corps de la requête
+site.step_success_criteria: Critères de succès
+site.step_value: Valeur
+site.step_workflow: Workflow
+site.theme: Thème
+site.theme_auto: Système
+site.used_in_workflows: Utilisé dans les workflows
+site.workflow: Workflow
+site.workflow_depends_on: Dépend de
+site.workflow_graph: Schéma
+site.workflow_inputs: Entrées
+site.workflow_outputs: Sorties
+site.workflow_steps: Étapes
+publish.rebuild_done: Les services sélectionnés ont été reconstruits et republiés.
+publish.rebuild_hint: Reconstruit les services sélectionnés à partir de la documentation actuelle, des overlays et des étiquettes.
+publish.rebuild_selected: Reconstruire la sélection
+publish.select_all_services: Sélectionner tous les services
+publish.select_service: Sélectionner le service
+site.more: Plus

@@ -1618,3 +1618,44 @@ integration.token_scopes: Права
 integration.users_write_warning: Система может создавать пользователей, изменять их роль (в пределах роли, выбранной ниже), блокировать их и сбрасывать настройки двухфакторной аутентификации. Суперадминистратора нельзя ни создать, ни изменить.
 license.feature_integration_api: API интеграции
 license.limit_max_integration_tokens: Токены API интеграции
+publish.display_breadcrumbs: Показывать навигационную цепочку
+publish.display_collapsed: По умолчанию свернуто
+publish.display_collapsible: Сервис можно свернуть в меню
+publish.display_labels: Показывать метки
+publish.display_labels_hint: «Метки появляются на сайте после пересборки версии: до этого изменения меток не отображаются».
+publish.display_readonly_hint: Версию сейчас нельзя изменить.
+publish.service_settings: Показать настройки службы
+site.action_end: Завершить рабочий процесс
+site.action_goto: Перейти к
+site.action_retry: Повторить попытку
+site.breadcrumbs: Навигационная цепочка
+site.collapse_service: Свернуть сервис
+site.expand_service: Развернуть сервис
+site.label_empty: Ничто не помечено этой меткой
+site.label_items: Материалы с меткой {label}
+site.labels: Метки
+site.step_not_published: Не опубликовано
+site.step_on_failure: При сбое
+site.step_on_success: При успехе
+site.step_operation: Операция
+site.step_outputs: Результаты
+site.step_parameters: Параметры
+site.step_request_body: Тело запроса
+site.step_success_criteria: Критерии успеха
+site.step_value: Значение
+site.step_workflow: Рабочий процесс
+site.theme: Тема
+site.theme_auto: Системная
+site.used_in_workflows: Используется в рабочих процессах
+site.workflow: Рабочий процесс
+site.workflow_depends_on: Зависит от
+site.workflow_graph: Схема
+site.workflow_inputs: Входные данные
+site.workflow_outputs: Выходные данные
+site.workflow_steps: Шаги
+publish.rebuild_done: Выбранные сервисы были пересозданы и повторно опубликованы.
+publish.rebuild_hint: Повторно собирает выбранные сервисы на основе текущей документации, наложений и меток.
+publish.rebuild_selected: Пересобрать выбранные
+publish.select_all_services: Выбрать все сервисы
+publish.select_service: Выбрать сервис
+site.more: Ещё

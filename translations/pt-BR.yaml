@@ -1611,3 +1611,44 @@ integration.token_scopes: Permissões
 integration.users_write_warning: O sistema pode criar usuários, alterar seu papel (até o papel escolhido abaixo), bloqueá-los e redefinir sua autenticação de dois fatores. Um superadmin nunca pode ser criado nem alterado.
 license.feature_integration_api: API de integração
 license.limit_max_integration_tokens: Tokens da API de integração
+publish.display_breadcrumbs: Mostrar trilha de navegação
+publish.display_collapsed: Recolhido por padrão
+publish.display_collapsible: O serviço pode ser recolhido no menu
+publish.display_labels: Mostrar rótulos
+publish.display_labels_hint: "Os rótulos chegam ao site quando a versão é reconstruída: uma alteração de rótulos não aparece até lá."
+publish.display_readonly_hint: A versão não pode ser alterada agora.
+publish.service_settings: Configurações de exibição do serviço
+site.action_end: Encerrar o fluxo de trabalho
+site.action_goto: Ir para
+site.action_retry: Tentar novamente
+site.breadcrumbs: Trilha de navegação
+site.collapse_service: Recolher o serviço
+site.expand_service: Expandir o serviço
+site.label_empty: Nada tem este rótulo
+site.label_items: Materiais com o rótulo {label}
+site.labels: Rótulos
+site.step_not_published: Não publicado
+site.step_on_failure: Em caso de falha
+site.step_on_success: Em caso de sucesso
+site.step_operation: Operação
+site.step_outputs: Saídas
+site.step_parameters: Parâmetros
+site.step_request_body: Corpo da requisição
+site.step_success_criteria: Critérios de sucesso
+site.step_value: Valor
+site.step_workflow: Fluxo de trabalho
+site.theme: Tema
+site.theme_auto: Sistema
+site.used_in_workflows: Usado em fluxos de trabalho
+site.workflow: Fluxo de trabalho
+site.workflow_depends_on: Depende de
+site.workflow_graph: Esquema
+site.workflow_inputs: Entradas
+site.workflow_outputs: Saídas
+site.workflow_steps: Passos
+publish.rebuild_done: Os serviços selecionados foram reconstruídos e publicados novamente.
+publish.rebuild_hint: Reconstrói os serviços selecionados a partir da documentação atual, dos overlays e dos rótulos.
+publish.rebuild_selected: Reconstruir selecionados
+publish.select_all_services: Selecionar todos os serviços
+publish.select_service: Selecionar o serviço
+site.more: Mais
