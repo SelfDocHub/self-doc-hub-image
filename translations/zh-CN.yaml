@@ -1818,3 +1818,86 @@ dbml.sql_failed: 无法生成 SQL
 dbml.sql_loading: 正在生成 SQL…
 dbml.sql_pick_dialect: 选择 SQL 文件所用的数据库
 dbml.sql_title: SQL
+admin.grouping_min_hint: 按名称前缀对表分组时使用：被较少表共用的前缀不会形成分组。留空表示 3。
+admin.environment_runs_label: 允许会更改数据的场景运行
+arazzo.env_runs_allowed: 允许更改数据
+arazzo.export: 导出
+arazzo.export_format: 报告格式
+arazzo.mode_hint: “按类型”无需预先准备的值：输入会自动生成，响应会对照文档中的状态码和模式进行检查。
+arazzo.mode_types: 按类型（值根据模式构建，响应对照文档检查）
+arazzo.mode_values: 具体值（场景和模板中的值）
+arazzo.no_environments: 没有环境：请在服务页面添加一个
+arazzo.report_title: 场景运行
+arazzo.run_action: 执行的操作
+arazzo.run_all: 检查所有场景
+arazzo.run_all_label: 所有场景
+arazzo.run_allow_outdated: 仍然运行过期的模板
+arazzo.run_body: 正文
+arazzo.run_confirm: 我确认以上步骤可以更改数据
+arazzo.run_confirm_needed: 请确认可以运行会更改数据的步骤。
+arazzo.run_criteria: 条件
+arazzo.run_dialog_title: 检查场景
+arazzo.run_environments: 场景所调用服务的环境
+arazzo.run_mode: 数据
+arazzo.run_no_services: 这些场景没有调用任何服务。
+arazzo.run_one: 检查场景
+arazzo.run_request: 请求
+arazzo.run_response: 响应
+arazzo.run_scenarios: 个场景
+arazzo.run_start: 运行
+arazzo.run_status_cancelled: 已取消
+arazzo.run_status_error: 错误
+arazzo.run_status_failed: 失败
+arazzo.run_status_passed: 通过
+arazzo.run_status_queued: 排队中
+arazzo.run_status_running: 运行中
+arazzo.run_status_skipped: 已跳过
+arazzo.run_status_unsupported: 不支持
+arazzo.run_steps: 个步骤
+arazzo.run_stop: 停止运行
+arazzo.run_unsafe: 这些步骤会在所选环境中更改数据：
+arazzo.run_waiting: 正在运行...
+arazzo.runs: 场景运行记录
+arazzo.runs_any_scenario: 任意场景
+arazzo.runs_any_status: 任意结果
+arazzo.runs_author: 作者
+arazzo.runs_empty: 尚未运行任何场景。
+arazzo.runs_refresh: 刷新运行记录
+arazzo.runs_since: 自此日期起的运行
+arazzo.runs_when: 开始时间
+arazzo.template: 模板
+arazzo.template_all: 所有场景
+arazzo.template_from_run: 将值保存为模板
+arazzo.template_name_prompt: 模板名称
+arazzo.template_none: 无模板
+arazzo.template_outdated: 已过期
+arazzo.template_saved: 模板已保存。
+arazzo.template_workflow_prompt: 要取值的本次运行的场景
+mcp.enable_scenario_unsafe_label: 场景运行可以更改数据（非 GET 的步骤）
+mcp.enable_scenario_write_label: 场景：创建和更改运行模板
+mcp.scenario_unsafe_warning: 通过“试一试”工具运行场景会发送真实请求。开启此开关后，在允许的环境中，它们还可以发送更改或删除数据的请求。
+mcp.scenario_write_warning: AI 可以保存和删除 Arazzo 场景的运行模板：即它们发送的值和期望的响应。它发送的机密值会被保存，但不会再次显示。
+arazzo.run_attempt: 尝试
+arazzo.run_collapse_all: 全部折叠
+arazzo.run_dependency: 依赖项，在该场景之前运行
+arazzo.run_expand_all: 全部展开
+arazzo.run_filter_all: 所有场景
+arazzo.run_filter_problems: 仅有问题的
+arazzo.run_headers: 请求头
+arazzo.run_nested: 嵌套场景
+arazzo.run_skipped_count: 个已跳过
+arazzo.run_time: 耗时
+arazzo.env_readonly: 只读
+arazzo.env_writable: 会更改数据
+arazzo.mode_types_desc: 值根据模式构建，响应对照文档检查
+arazzo.mode_types_title: 按类型
+arazzo.mode_values_desc: 场景和模板中的值
+arazzo.mode_values_title: 具体值
+arazzo.run_data_title: 运行数据
+arazzo.run_env_title: 环境
+arazzo.run_loading: 加载中…
+arazzo.run_no_env_for: 服务 {service} 没有环境：无法运行。请在服务设置中添加环境。
+arazzo.run_template_label: 值模板
+arazzo.run_unsafe_scenarios: "{n} 个场景"
+arazzo.run_unsafe_steps: "{n} 个步骤"
+arazzo.run_unsafe_title: 更改数据

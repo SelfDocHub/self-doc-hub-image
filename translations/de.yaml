@@ -1818,3 +1818,86 @@ dbml.sql_failed: Das SQL kann nicht erstellt werden
 dbml.sql_loading: SQL wird erstellt…
 dbml.sql_pick_dialect: Wählen Sie die Datenbank für die SQL-Datei
 dbml.sql_title: SQL
+admin.grouping_min_hint: "Wird verwendet, wenn Tabellen nach Namenspräfix gruppiert werden: Ein Präfix, das weniger Tabellen gemeinsam haben, bildet keine Gruppe. Leer bedeutet 3."
+admin.environment_runs_label: Szenarioausführungen erlauben, die Daten ändern
+arazzo.env_runs_allowed: erlaubt Datenänderungen
+arazzo.export: Exportieren
+arazzo.export_format: Berichtsformat
+arazzo.mode_hint: "Bei „Nach Typen“ sind keine vorbereiteten Werte nötig: Die Eingaben werden erzeugt und die Antworten gegen die dokumentierten Statuscodes und Schemas geprüft."
+arazzo.mode_types: Nach Typen (Werte werden aus den Schemas erzeugt, Antworten werden gegen die Dokumentation geprüft)
+arazzo.mode_values: Konkrete Werte (die des Szenarios und der Vorlage)
+arazzo.no_environments: "Keine Umgebung: Fügen Sie auf der Service-Seite eine hinzu"
+arazzo.report_title: Szenarioausführung
+arazzo.run_action: Ausgeführte Aktion
+arazzo.run_all: Alle Szenarien prüfen
+arazzo.run_all_label: Alle Szenarien
+arazzo.run_allow_outdated: Veraltete Vorlage trotzdem ausführen
+arazzo.run_body: Body
+arazzo.run_confirm: Ich bestätige, dass die obigen Schritte Daten ändern dürfen
+arazzo.run_confirm_needed: Bestätigen Sie, dass die Schritte, die Daten ändern, ausgeführt werden dürfen.
+arazzo.run_criteria: Kriterien
+arazzo.run_dialog_title: Szenarien prüfen
+arazzo.run_environments: Umgebungen der Services, die die Szenarien aufrufen
+arazzo.run_mode: Daten
+arazzo.run_no_services: Die Szenarien rufen keinen Service auf.
+arazzo.run_one: Szenario prüfen
+arazzo.run_request: Anfrage
+arazzo.run_response: Antwort
+arazzo.run_scenarios: Szenarien
+arazzo.run_start: Starten
+arazzo.run_status_cancelled: Abgebrochen
+arazzo.run_status_error: Fehler
+arazzo.run_status_failed: Fehlgeschlagen
+arazzo.run_status_passed: Bestanden
+arazzo.run_status_queued: In der Warteschlange
+arazzo.run_status_running: Läuft
+arazzo.run_status_skipped: Übersprungen
+arazzo.run_status_unsupported: Nicht unterstützt
+arazzo.run_steps: Schritte
+arazzo.run_stop: Ausführung stoppen
+arazzo.run_unsafe: "Diese Schritte ändern Daten in der gewählten Umgebung:"
+arazzo.run_waiting: Die Ausführung läuft...
+arazzo.runs: Szenarioausführungen
+arazzo.runs_any_scenario: Beliebiges Szenario
+arazzo.runs_any_status: Beliebiges Ergebnis
+arazzo.runs_author: Autor
+arazzo.runs_empty: Es wurde noch kein Szenario ausgeführt.
+arazzo.runs_refresh: Ausführungen aktualisieren
+arazzo.runs_since: Ausführungen seit diesem Datum
+arazzo.runs_when: Gestartet
+arazzo.template: Vorlage
+arazzo.template_all: alle Szenarien
+arazzo.template_from_run: Werte als Vorlage speichern
+arazzo.template_name_prompt: Name der Vorlage
+arazzo.template_none: Keine Vorlage
+arazzo.template_outdated: veraltet
+arazzo.template_saved: Die Vorlage wurde gespeichert.
+arazzo.template_workflow_prompt: Das Szenario dieser Ausführung, dessen Werte übernommen werden sollen
+mcp.enable_scenario_unsafe_label: Szenarioausführungen dürfen Daten ändern (Schritte, die kein GET sind)
+mcp.enable_scenario_write_label: "Szenarien: Ausführungsvorlagen erstellen und ändern"
+mcp.scenario_unsafe_warning: Szenarioausführungen über die Try-It-Tools senden echte Anfragen. Mit diesem Schalter dürfen sie in den Umgebungen, die es erlauben, auch Anfragen senden, die Daten ändern oder löschen.
+mcp.scenario_write_warning: "Die KI kann die Ausführungsvorlagen von Arazzo-Szenarien speichern und löschen: die Werte, die sie senden, und die Antworten, die sie erwarten. Geheime Werte, die sie sendet, werden gespeichert, aber nie wieder angezeigt."
+arazzo.run_attempt: Versuch
+arazzo.run_collapse_all: Alle einklappen
+arazzo.run_dependency: Abhängigkeit, läuft vor dem Szenario
+arazzo.run_expand_all: Alle ausklappen
+arazzo.run_filter_all: Alle Szenarien
+arazzo.run_filter_problems: Nur mit Problemen
+arazzo.run_headers: Header
+arazzo.run_nested: Verschachteltes Szenario
+arazzo.run_skipped_count: übersprungen
+arazzo.run_time: Zeit
+arazzo.env_readonly: schreibgeschützt
+arazzo.env_writable: ändert Daten
+arazzo.mode_types_desc: Werte werden aus Schemas erzeugt, Antworten werden gegen die Dokumentation geprüft
+arazzo.mode_types_title: Nach Typen
+arazzo.mode_values_desc: Werte des Szenarios und der Vorlage
+arazzo.mode_values_title: Konkrete Werte
+arazzo.run_data_title: Ausführungsdaten
+arazzo.run_env_title: Umgebung
+arazzo.run_loading: Wird geladen…
+arazzo.run_no_env_for: "Der Service {service} hat keine Umgebungen: Die Ausführung ist nicht möglich. Fügen Sie in den Service-Einstellungen eine Umgebung hinzu."
+arazzo.run_template_label: Werte-Vorlage
+arazzo.run_unsafe_scenarios: "{n} Szenarien"
+arazzo.run_unsafe_steps: "{n} Schritte"
+arazzo.run_unsafe_title: Daten ändern

@@ -1825,3 +1825,86 @@ dbml.sql_failed: Не удаётся записать SQL
 dbml.sql_loading: Запись SQL…
 dbml.sql_pick_dialect: Выберите базу данных для файла SQL
 dbml.sql_title: SQL
+admin.grouping_min_hint: "Используется при группировке таблиц по префиксу имени: префикс, общий для меньшего числа таблиц, группу не образует. Пусто означает 3."
+admin.environment_runs_label: Разрешить запуски сценариев, которые меняют данные
+arazzo.env_runs_allowed: разрешает изменение данных
+arazzo.export: Экспорт
+arazzo.export_format: Формат отчёта
+arazzo.mode_hint: "По типам не требует готовых значений: входные данные генерируются, а ответы проверяются на соответствие описанным статусам и схемам."
+arazzo.mode_types: По типам (значения строятся из схем, ответы проверяются по документации)
+arazzo.mode_values: Конкретные значения (из сценария и шаблона)
+arazzo.no_environments: "Нет окружения: добавьте его на странице сервиса"
+arazzo.report_title: Запуск сценария
+arazzo.run_action: Выполненное действие
+arazzo.run_all: Проверить все сценарии
+arazzo.run_all_label: Все сценарии
+arazzo.run_allow_outdated: Всё равно запустить устаревший шаблон
+arazzo.run_body: Тело
+arazzo.run_confirm: Подтверждаю, что перечисленные выше шаги могут изменить данные
+arazzo.run_confirm_needed: Подтвердите, что шаги, меняющие данные, могут быть выполнены.
+arazzo.run_criteria: Критерии
+arazzo.run_dialog_title: Проверка сценариев
+arazzo.run_environments: Окружения сервисов, которые вызывают сценарии
+arazzo.run_mode: Данные
+arazzo.run_no_services: Сценарии не вызывают ни одного сервиса.
+arazzo.run_one: Проверить сценарий
+arazzo.run_request: Запрос
+arazzo.run_response: Ответ
+arazzo.run_scenarios: сценарии
+arazzo.run_start: Запустить
+arazzo.run_status_cancelled: Отменён
+arazzo.run_status_error: Ошибка
+arazzo.run_status_failed: Не пройден
+arazzo.run_status_passed: Пройден
+arazzo.run_status_queued: В очереди
+arazzo.run_status_running: Выполняется
+arazzo.run_status_skipped: Пропущен
+arazzo.run_status_unsupported: Не поддерживается
+arazzo.run_steps: шаги
+arazzo.run_stop: Остановить запуск
+arazzo.run_unsafe: "Эти шаги меняют данные в выбранном окружении:"
+arazzo.run_waiting: Запуск выполняется...
+arazzo.runs: Запуски сценариев
+arazzo.runs_any_scenario: Любой сценарий
+arazzo.runs_any_status: Любой результат
+arazzo.runs_author: Автор
+arazzo.runs_empty: Ни один сценарий ещё не запускался.
+arazzo.runs_refresh: Обновить запуски
+arazzo.runs_since: Запуски начиная с этой даты
+arazzo.runs_when: Начало
+arazzo.template: Шаблон
+arazzo.template_all: все сценарии
+arazzo.template_from_run: Сохранить значения как шаблон
+arazzo.template_name_prompt: Название шаблона
+arazzo.template_none: Без шаблона
+arazzo.template_outdated: устарел
+arazzo.template_saved: Шаблон сохранён.
+arazzo.template_workflow_prompt: Сценарий этого запуска, значения которого нужно взять
+mcp.enable_scenario_unsafe_label: Запуски сценариев могут менять данные (шаги не GET)
+mcp.enable_scenario_write_label: "Сценарии: создавать и менять шаблоны запусков"
+mcp.scenario_unsafe_warning: Запуски сценариев через инструменты Try-It отправляют настоящие запросы. С этим переключателем они могут также отправлять запросы, которые меняют или удаляют данные, в окружениях, где это разрешено.
+mcp.scenario_write_warning: "ИИ может сохранять и удалять шаблоны запусков сценариев Arazzo: значения, которые они отправляют, и ответы, которые они ожидают. Секретные значения, которые он отправляет, сохраняются, но обратно не показываются."
+arazzo.run_attempt: attempt
+arazzo.run_collapse_all: Collapse all
+arazzo.run_dependency: Dependency, runs before the scenario
+arazzo.run_expand_all: Expand all
+arazzo.run_filter_all: All scenarios
+arazzo.run_filter_problems: Only with problems
+arazzo.run_headers: Headers
+arazzo.run_nested: Nested scenario
+arazzo.run_skipped_count: skipped
+arazzo.run_time: Time
+arazzo.env_readonly: read only
+arazzo.env_writable: changes data
+arazzo.mode_types_desc: Values are built from schemas, responses are checked against the docs
+arazzo.mode_types_title: By types
+arazzo.mode_values_desc: Values of the scenario and the template
+arazzo.mode_values_title: Concrete values
+arazzo.run_data_title: Run data
+arazzo.run_env_title: Environment
+arazzo.run_loading: Loading…
+arazzo.run_no_env_for: "Service {service} has no environments: the run is impossible. Add an environment in the service settings."
+arazzo.run_template_label: Values template
+arazzo.run_unsafe_scenarios: {n} scenarios
+arazzo.run_unsafe_steps: {n} steps
+arazzo.run_unsafe_title: Change data

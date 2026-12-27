@@ -1818,3 +1818,86 @@ dbml.sql_failed: No se puede generar el SQL
 dbml.sql_loading: Generando el SQL…
 dbml.sql_pick_dialect: Elija la base de datos para el archivo SQL
 dbml.sql_title: SQL
+admin.grouping_min_hint: "Se usa cuando las tablas se agrupan por prefijo del nombre: un prefijo compartido por menos tablas no forma un grupo. Vacío significa 3."
+admin.environment_runs_label: Permitir ejecuciones de escenarios que cambian datos
+arazzo.env_runs_allowed: permite cambios de datos
+arazzo.export: Exportar
+arazzo.export_format: Formato del informe
+arazzo.mode_hint: "Por tipos no necesita valores preparados: las entradas se generan y las respuestas se comprueban con los estados y esquemas documentados."
+arazzo.mode_types: Por tipos (los valores se construyen a partir de los esquemas, las respuestas se comprueban con la documentación)
+arazzo.mode_values: Valores concretos (los del escenario y de la plantilla)
+arazzo.no_environments: "Ningún entorno: añada uno en la página del servicio"
+arazzo.report_title: Ejecución del escenario
+arazzo.run_action: Acción realizada
+arazzo.run_all: Comprobar todos los escenarios
+arazzo.run_all_label: Todos los escenarios
+arazzo.run_allow_outdated: Ejecutar la plantilla obsoleta de todos modos
+arazzo.run_body: Cuerpo
+arazzo.run_confirm: Confirmo que los pasos anteriores pueden cambiar datos
+arazzo.run_confirm_needed: Confirme que se pueden ejecutar los pasos que cambian datos.
+arazzo.run_criteria: Criterios
+arazzo.run_dialog_title: Comprobar escenarios
+arazzo.run_environments: Entornos de los servicios a los que llaman los escenarios
+arazzo.run_mode: Datos
+arazzo.run_no_services: Los escenarios no llaman a ningún servicio.
+arazzo.run_one: Comprobar el escenario
+arazzo.run_request: Solicitud
+arazzo.run_response: Respuesta
+arazzo.run_scenarios: escenarios
+arazzo.run_start: Ejecutar
+arazzo.run_status_cancelled: Cancelado
+arazzo.run_status_error: Error
+arazzo.run_status_failed: Fallido
+arazzo.run_status_passed: Superado
+arazzo.run_status_queued: En cola
+arazzo.run_status_running: En ejecución
+arazzo.run_status_skipped: Omitido
+arazzo.run_status_unsupported: No admitido
+arazzo.run_steps: pasos
+arazzo.run_stop: Detener la ejecución
+arazzo.run_unsafe: "Estos pasos cambian datos en el entorno elegido:"
+arazzo.run_waiting: La ejecución está en curso...
+arazzo.runs: Ejecuciones de escenarios
+arazzo.runs_any_scenario: Cualquier escenario
+arazzo.runs_any_status: Cualquier resultado
+arazzo.runs_author: Autor
+arazzo.runs_empty: Aún no se ha ejecutado ningún escenario.
+arazzo.runs_refresh: Actualizar las ejecuciones
+arazzo.runs_since: Ejecuciones desde esta fecha
+arazzo.runs_when: Iniciada
+arazzo.template: Plantilla
+arazzo.template_all: todos los escenarios
+arazzo.template_from_run: Guardar los valores como plantilla
+arazzo.template_name_prompt: Nombre de la plantilla
+arazzo.template_none: Sin plantilla
+arazzo.template_outdated: obsoleta
+arazzo.template_saved: La plantilla se ha guardado.
+arazzo.template_workflow_prompt: El escenario de esta ejecución del que tomar los valores
+mcp.enable_scenario_unsafe_label: Las ejecuciones de escenarios pueden cambiar datos (pasos que no son GET)
+mcp.enable_scenario_write_label: "Escenarios: crear y modificar plantillas de ejecución"
+mcp.scenario_unsafe_warning: Las ejecuciones de escenarios mediante las herramientas Probar envían solicitudes reales. Con este interruptor también pueden enviar solicitudes que cambian o eliminan datos, en los entornos que lo permiten.
+mcp.scenario_write_warning: "La IA puede guardar y eliminar las plantillas de ejecución de los escenarios Arazzo: los valores que envían y las respuestas que esperan. Los valores secretos que envía se guardan, pero nunca se vuelven a mostrar."
+arazzo.run_attempt: intento
+arazzo.run_collapse_all: Contraer todo
+arazzo.run_dependency: Dependencia, se ejecuta antes del escenario
+arazzo.run_expand_all: Expandir todo
+arazzo.run_filter_all: Todos los escenarios
+arazzo.run_filter_problems: Solo con problemas
+arazzo.run_headers: Encabezados
+arazzo.run_nested: Escenario anidado
+arazzo.run_skipped_count: omitidos
+arazzo.run_time: Tiempo
+arazzo.env_readonly: solo lectura
+arazzo.env_writable: cambia datos
+arazzo.mode_types_desc: Los valores se construyen a partir de esquemas, las respuestas se comprueban con la documentación
+arazzo.mode_types_title: Por tipos
+arazzo.mode_values_desc: Valores del escenario y de la plantilla
+arazzo.mode_values_title: Valores concretos
+arazzo.run_data_title: Datos de la ejecución
+arazzo.run_env_title: Entorno
+arazzo.run_loading: Cargando…
+arazzo.run_no_env_for: "El servicio {service} no tiene entornos: la ejecución es imposible. Añada un entorno en los ajustes del servicio."
+arazzo.run_template_label: Plantilla de valores
+arazzo.run_unsafe_scenarios: "{n} escenarios"
+arazzo.run_unsafe_steps: "{n} pasos"
+arazzo.run_unsafe_title: Cambiar datos

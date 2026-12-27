@@ -1818,3 +1818,86 @@ dbml.sql_failed: Le SQL ne peut pas être généré
 dbml.sql_loading: Génération du SQL…
 dbml.sql_pick_dialect: Choisissez la base de données pour le fichier SQL
 dbml.sql_title: SQL
+admin.grouping_min_hint: "Utilisé lorsque les tables sont regroupées par préfixe du nom : un préfixe partagé par moins de tables ne forme pas un groupe. Vide signifie 3."
+admin.environment_runs_label: Autoriser les exécutions de scénarios qui modifient des données
+arazzo.env_runs_allowed: autorise les modifications de données
+arazzo.export: Exporter
+arazzo.export_format: Format du rapport
+arazzo.mode_hint: "Par types ne nécessite aucune valeur préparée : les entrées sont générées et les réponses sont vérifiées par rapport aux statuts et schémas documentés."
+arazzo.mode_types: Par types (les valeurs sont construites à partir des schémas, les réponses sont vérifiées par rapport à la documentation)
+arazzo.mode_values: Valeurs concrètes (celles du scénario et du modèle)
+arazzo.no_environments: "Aucun environnement : ajoutez-en un sur la page du service"
+arazzo.report_title: Exécution du scénario
+arazzo.run_action: Action effectuée
+arazzo.run_all: Vérifier tous les scénarios
+arazzo.run_all_label: Tous les scénarios
+arazzo.run_allow_outdated: Exécuter quand même le modèle obsolète
+arazzo.run_body: Corps
+arazzo.run_confirm: Je confirme que les étapes ci-dessus peuvent modifier des données
+arazzo.run_confirm_needed: Confirmez que les étapes qui modifient des données peuvent être exécutées.
+arazzo.run_criteria: Critères
+arazzo.run_dialog_title: Vérifier les scénarios
+arazzo.run_environments: Environnements des services appelés par les scénarios
+arazzo.run_mode: Données
+arazzo.run_no_services: Les scénarios n'appellent aucun service.
+arazzo.run_one: Vérifier le scénario
+arazzo.run_request: Requête
+arazzo.run_response: Réponse
+arazzo.run_scenarios: scénarios
+arazzo.run_start: Lancer
+arazzo.run_status_cancelled: Annulé
+arazzo.run_status_error: Erreur
+arazzo.run_status_failed: Échoué
+arazzo.run_status_passed: Réussi
+arazzo.run_status_queued: En file d'attente
+arazzo.run_status_running: En cours
+arazzo.run_status_skipped: Ignoré
+arazzo.run_status_unsupported: Non pris en charge
+arazzo.run_steps: étapes
+arazzo.run_stop: Arrêter l'exécution
+arazzo.run_unsafe: "Ces étapes modifient des données dans l'environnement choisi :"
+arazzo.run_waiting: L'exécution est en cours...
+arazzo.runs: Exécutions de scénarios
+arazzo.runs_any_scenario: N'importe quel scénario
+arazzo.runs_any_status: N'importe quel résultat
+arazzo.runs_author: Auteur
+arazzo.runs_empty: Aucun scénario n'a encore été exécuté.
+arazzo.runs_refresh: Actualiser les exécutions
+arazzo.runs_since: Exécutions depuis cette date
+arazzo.runs_when: Démarrée
+arazzo.template: Modèle
+arazzo.template_all: tous les scénarios
+arazzo.template_from_run: Enregistrer les valeurs comme modèle
+arazzo.template_name_prompt: Nom du modèle
+arazzo.template_none: Aucun modèle
+arazzo.template_outdated: obsolète
+arazzo.template_saved: Le modèle est enregistré.
+arazzo.template_workflow_prompt: Le scénario de cette exécution dont reprendre les valeurs
+mcp.enable_scenario_unsafe_label: Les exécutions de scénarios peuvent modifier des données (étapes autres que GET)
+mcp.enable_scenario_write_label: "Scénarios : créer et modifier des modèles d'exécution"
+mcp.scenario_unsafe_warning: Les exécutions de scénarios via les outils Essayer envoient de vraies requêtes. Avec ce commutateur, elles peuvent aussi envoyer des requêtes qui modifient ou suppriment des données, dans les environnements qui l'autorisent.
+mcp.scenario_write_warning: "L'IA peut enregistrer et supprimer les modèles d'exécution des scénarios Arazzo : les valeurs qu'ils envoient et les réponses attendues. Les valeurs secrètes qu'elle envoie sont stockées mais jamais réaffichées."
+arazzo.run_attempt: tentative
+arazzo.run_collapse_all: Tout replier
+arazzo.run_dependency: Dépendance, exécutée avant le scénario
+arazzo.run_expand_all: Tout déplier
+arazzo.run_filter_all: Tous les scénarios
+arazzo.run_filter_problems: Seulement avec problèmes
+arazzo.run_headers: En-têtes
+arazzo.run_nested: Scénario imbriqué
+arazzo.run_skipped_count: ignorées
+arazzo.run_time: Durée
+arazzo.env_readonly: lecture seule
+arazzo.env_writable: modifie les données
+arazzo.mode_types_desc: Les valeurs sont construites à partir des schémas, les réponses sont vérifiées par rapport à la documentation
+arazzo.mode_types_title: Par types
+arazzo.mode_values_desc: Valeurs du scénario et du modèle
+arazzo.mode_values_title: Valeurs concrètes
+arazzo.run_data_title: Données de l'exécution
+arazzo.run_env_title: Environnement
+arazzo.run_loading: Chargement…
+arazzo.run_no_env_for: "Le service {service} n'a aucun environnement : l'exécution est impossible. Ajoutez un environnement dans les paramètres du service."
+arazzo.run_template_label: Modèle de valeurs
+arazzo.run_unsafe_scenarios: "{n} scénarios"
+arazzo.run_unsafe_steps: "{n} étapes"
+arazzo.run_unsafe_title: Modifier des données

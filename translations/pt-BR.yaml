@@ -1818,3 +1818,86 @@ dbml.sql_failed: Não é possível gerar o SQL
 dbml.sql_loading: Gerando o SQL…
 dbml.sql_pick_dialect: Escolha o banco de dados para o arquivo SQL
 dbml.sql_title: SQL
+admin.grouping_min_hint: "Usado quando as tabelas são agrupadas por prefixo do nome: um prefixo compartilhado por menos tabelas não forma um grupo. Vazio significa 3."
+admin.environment_runs_label: Permitir execuções de cenários que alteram dados
+arazzo.env_runs_allowed: permite alterações de dados
+arazzo.export: Exportar
+arazzo.export_format: Formato do relatório
+arazzo.mode_hint: "Por tipos não precisa de valores preparados: as entradas são geradas e as respostas são verificadas com os status e esquemas documentados."
+arazzo.mode_types: Por tipos (os valores são construídos a partir dos esquemas, as respostas são verificadas com a documentação)
+arazzo.mode_values: Valores concretos (os do cenário e do modelo)
+arazzo.no_environments: "Nenhum ambiente: adicione um na página do serviço"
+arazzo.report_title: Execução do cenário
+arazzo.run_action: Ação realizada
+arazzo.run_all: Verificar todos os cenários
+arazzo.run_all_label: Todos os cenários
+arazzo.run_allow_outdated: Executar o modelo desatualizado mesmo assim
+arazzo.run_body: Corpo
+arazzo.run_confirm: Confirmo que os passos acima podem alterar dados
+arazzo.run_confirm_needed: Confirme que os passos que alteram dados podem ser executados.
+arazzo.run_criteria: Critérios
+arazzo.run_dialog_title: Verificar cenários
+arazzo.run_environments: Ambientes dos serviços que os cenários chamam
+arazzo.run_mode: Dados
+arazzo.run_no_services: Os cenários não chamam nenhum serviço.
+arazzo.run_one: Verificar o cenário
+arazzo.run_request: Requisição
+arazzo.run_response: Resposta
+arazzo.run_scenarios: cenários
+arazzo.run_start: Executar
+arazzo.run_status_cancelled: Cancelado
+arazzo.run_status_error: Erro
+arazzo.run_status_failed: Falhou
+arazzo.run_status_passed: Aprovado
+arazzo.run_status_queued: Na fila
+arazzo.run_status_running: Em execução
+arazzo.run_status_skipped: Ignorado
+arazzo.run_status_unsupported: Não suportado
+arazzo.run_steps: passos
+arazzo.run_stop: Interromper a execução
+arazzo.run_unsafe: "Estes passos alteram dados no ambiente escolhido:"
+arazzo.run_waiting: A execução está em andamento...
+arazzo.runs: Execuções de cenários
+arazzo.runs_any_scenario: Qualquer cenário
+arazzo.runs_any_status: Qualquer resultado
+arazzo.runs_author: Autor
+arazzo.runs_empty: Nenhum cenário foi executado ainda.
+arazzo.runs_refresh: Atualizar as execuções
+arazzo.runs_since: Execuções desde esta data
+arazzo.runs_when: Iniciada
+arazzo.template: Modelo
+arazzo.template_all: todos os cenários
+arazzo.template_from_run: Salvar os valores como modelo
+arazzo.template_name_prompt: Nome do modelo
+arazzo.template_none: Sem modelo
+arazzo.template_outdated: desatualizado
+arazzo.template_saved: O modelo foi salvo.
+arazzo.template_workflow_prompt: O cenário desta execução do qual tomar os valores
+mcp.enable_scenario_unsafe_label: As execuções de cenários podem alterar dados (passos que não são GET)
+mcp.enable_scenario_write_label: "Cenários: criar e alterar modelos de execução"
+mcp.scenario_unsafe_warning: As execuções de cenários pelas ferramentas Testar enviam requisições reais. Com esta chave, elas também podem enviar requisições que alteram ou excluem dados, nos ambientes que permitem.
+mcp.scenario_write_warning: "A IA pode salvar e excluir os modelos de execução dos cenários Arazzo: os valores que eles enviam e as respostas que esperam. Valores secretos que ela envia são armazenados, mas nunca mostrados novamente."
+arazzo.run_attempt: tentativa
+arazzo.run_collapse_all: Recolher tudo
+arazzo.run_dependency: Dependência, executada antes do cenário
+arazzo.run_expand_all: Expandir tudo
+arazzo.run_filter_all: Todos os cenários
+arazzo.run_filter_problems: Somente com problemas
+arazzo.run_headers: Cabeçalhos
+arazzo.run_nested: Cenário aninhado
+arazzo.run_skipped_count: ignorados
+arazzo.run_time: Tempo
+arazzo.env_readonly: somente leitura
+arazzo.env_writable: altera dados
+arazzo.mode_types_desc: Os valores são construídos a partir de esquemas, as respostas são verificadas com a documentação
+arazzo.mode_types_title: Por tipos
+arazzo.mode_values_desc: Valores do cenário e do modelo
+arazzo.mode_values_title: Valores concretos
+arazzo.run_data_title: Dados da execução
+arazzo.run_env_title: Ambiente
+arazzo.run_loading: Carregando…
+arazzo.run_no_env_for: "O serviço {service} não tem ambientes: a execução é impossível. Adicione um ambiente nas configurações do serviço."
+arazzo.run_template_label: Modelo de valores
+arazzo.run_unsafe_scenarios: "{n} cenários"
+arazzo.run_unsafe_steps: "{n} passos"
+arazzo.run_unsafe_title: Alterar dados
